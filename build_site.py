@@ -6,6 +6,7 @@ Sources of truth:
   ~/workspace/ssq/draws_current.json   (draw snapshot, engine default)
 """
 import json
+import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -224,6 +225,13 @@ def main():
     # reach the public site (2026-12-16 debug hardening). Paper amount
     # fields are stripped in the same sweep (user, 2026-12-17).
     data = strip_paper_amounts(strip_local_paths(data))
+    # Standing regression gate (2026-12-21): fast tests must pass against
+    # the exact payload before data.js is written; fail loudly otherwise.
+    sys.path.insert(0, str(Path.home() / "workspace/quant_tests"))
+    import run_tests as _qt
+    _ok, _failures = _qt.gate("ssq", data)
+    if not _ok:
+        raise SystemExit("quant_tests gate FAILED (ssq): " + "; ".join(_failures))
     out = HERE / "data.js"
     out.write_text("window.SITE_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
                    encoding="utf-8")
