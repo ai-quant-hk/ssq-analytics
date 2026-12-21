@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "雙色球量化分析系統",
  "site_subtitle": "SSQ Analytics",
- "updated_at": "2026-12-20 21:53 HKT",
+ "updated_at": "2026-12-21 09:56 HKT",
  "framework_version": "SSQ v2（26146 起）",
  "version_approval": {
   "approved_version": "ssq-v2",
@@ -2259,7 +2259,16 @@ window.SITE_DATA = {
    "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
   },
   "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20 貼下限屬 v2 已知性格）；v2 首期紅球5對理論4.3636（z +0.367），總累計18對17.4544（z +0.157），喺噪音範圍；200期六變體配對回測（N=7，修正門檻見 multiple_testing）無超出噪音改善。無需改方向。",
-  "direction_change": "none"
+  "direction_change": "none",
+  "margin_precision_correction_2026_12_21": {
+   "corrected_at": "2026-12-21T09:58:00+08:00",
+   "reason": "2026-12-21 debug: structural_inspection.definition_compliance prose margins were computed from rounded averages (B +3.078, C +2.469). Exact integer-sum margins on the 3,542-draw baseline: B avg omission 56/6 - 1.6*(129/33) = +3.079 (3.078788); C avg last50 83/6 - 1.25*(300/33) = +2.470 (2.469697). Original prose preserved unchanged above; private tool and public site already render the exact values. Compliance verdicts, hits, cumulative and 26147 picks unaffected.",
+   "exact_margins": {
+    "B": "+3.079",
+    "C": "+2.470"
+   },
+   "original_prose_preserved": true
+  }
  },
  "reviews": [
   {
@@ -6061,7 +6070,16 @@ window.SITE_DATA = {
     "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
    },
    "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20 貼下限屬 v2 已知性格）；v2 首期紅球5對理論4.3636（z +0.367），總累計18對17.4544（z +0.157），喺噪音範圍；200期六變體配對回測（N=7，修正門檻見 multiple_testing）無超出噪音改善。無需改方向。",
-   "direction_change": "none"
+   "direction_change": "none",
+   "margin_precision_correction_2026_12_21": {
+    "corrected_at": "2026-12-21T09:58:00+08:00",
+    "reason": "2026-12-21 debug: structural_inspection.definition_compliance prose margins were computed from rounded averages (B +3.078, C +2.469). Exact integer-sum margins on the 3,542-draw baseline: B avg omission 56/6 - 1.6*(129/33) = +3.079 (3.078788); C avg last50 83/6 - 1.25*(300/33) = +2.470 (2.469697). Original prose preserved unchanged above; private tool and public site already render the exact values. Compliance verdicts, hits, cumulative and 26147 picks unaffected.",
+    "exact_margins": {
+     "B": "+3.079",
+     "C": "+2.470"
+    },
+    "original_prose_preserved": true
+   }
   }
  ],
  "backtest": {

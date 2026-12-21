@@ -614,7 +614,7 @@
     '<button type="button" id="prize-load" class="action-btn">載入 ' + esc(D.pending_issue || "") + " 四組</button>" +
     '<button type="button" id="prize-clear" class="action-btn">清除全部</button></div>' +
     '<div id="prize-result"></div>' +
-    "<p class='muted'>固定獎金：三等 ¥3,000、四等 ¥200、五等 ¥10、六等 ¥5；一、二等浮動獎金未核實。</p></div>";
+    "<p class='muted'>固定獎金：三等 ¥3,000、四等 ¥200、五等 ¥10、六等 ¥5；一、二等浮動獎金未核實。派獎期間嘅六等獎翻番只適用單票滿 ¥20 嘅彩票，呢度按基本獎級計。</p></div>";
   var prizeBudget = '<div class="card"><h2>實際購買紀錄</h2>' +
     "<p>實際購買紀錄只存你部機嘅瀏覽器，唔會上傳。</p>" +
     '<div class="controls"><label>期號 <input id="act-issue" type="text" value="' + esc(D.pending_issue || "") + '"></label>' +
