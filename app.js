@@ -74,10 +74,8 @@
   var cum = rv.cumulative || {};
   var st = D.stats || {};
 
-  function checkLines(k) {
-    var c = checks[k];
-    if (!c || !c.metrics) return "";
-    var m = c.metrics;
+  function checkLinesFor(k, m, blueAvg, blueP75) {
+    if (!m) return "";
     var lines = [];
     if (k === "A") {
       lines.push("奇數 " + m.odd + "（需 3）");
@@ -85,7 +83,7 @@
       lines.push("三區 " + (m.zones || []).join("-") + "（每區 1–3）");
       lines.push("跨度 " + m.span + "（需 ≥18）");
       lines.push("連號對 " + m.consecutive_pairs + "、最大連號 " + m.max_run + "（需 ≤1 對、無三連）");
-      lines.push("藍球遺漏 " + m.blue_omission + (st.avg_blue_omission != null ? "（需 ≤平均+4 = " + (st.avg_blue_omission + 4).toFixed(2) + "）" : ""));
+      lines.push("藍球遺漏 " + m.blue_omission + (blueAvg != null ? "（需 ≤平均+4 = " + (blueAvg + 4).toFixed(2) + "）" : ""));
     } else if (k === "B") {
       // Margins from exact integer sums (metrics carry rounded averages):
       // sum_omission = round(avg*6), total omission = round(overall*33).
@@ -94,7 +92,7 @@
       lines.push("平均遺漏 " + m.avg_red_omission + "（門檻 " + bThr.toFixed(3) + "，邊際 " + (bMargin >= 0 ? "+" : "") + bMargin.toFixed(3) + (bMargin < 0 ? "，未達門檻" : (bMargin < 0.5 ? "，貼線通過" : "")) + "）");
       lines.push("遺漏 Top8 入選 " + m.red_omission_top8_count + "（需 ≥2）");
       lines.push("三區 " + (m.zones || []).join("-") + "（每區 ≥1）");
-      lines.push("藍球遺漏 " + m.blue_omission + "（需 ≥75 百分位" + (st.blue_omission_p75 != null ? " " + st.blue_omission_p75 : "") + "）");
+      lines.push("藍球遺漏 " + m.blue_omission + "（需 ≥75 百分位" + (blueP75 != null ? " " + blueP75 : "") + "）");
     } else if (k === "C") {
       // Exact margin: sum_last50/6 - 1.25*(300/33); rounded inputs gave
       // +2.469 for 26146 where the exact margin is +2.470.
@@ -111,6 +109,27 @@
       lines.push("藍球非熱門且唔同上期");
     }
     return '<ul class="check-list">' + lines.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+  }
+
+  // Framework scores always display with exactly 4 decimals (user,
+  // 2026-12-21); stored values are unchanged.
+  function fmtScore(v) { return v == null ? "—" : Number(v).toFixed(4); }
+
+  // 「點解揀呢組」 fold shared by the pending picks and retained reviews.
+  // Renders only when the full detail is present; older v1 reviews carry
+  // no sets_detail and render nothing.
+  function setDetailFold(k, d, candCount, blueAvg, blueP75) {
+    if (!d || d.score == null || d.red_rank == null || candCount == null || !d.metrics) return "";
+    var extra = "<li>框架分 " + fmtScore(d.score) + " · 紅球排名第 " + d.red_rank +
+      "（候選 " + Number(candCount).toLocaleString() + " 組）</li>";
+    if (d.strategy_alone_top && d.strategy_alone_top.score != null && d.cross_set_cost != null) {
+      var top = d.strategy_alone_top;
+      extra += "<li>單獨最高：" + (top.reds || []).map(pad).join(" ") + " + " + pad(top.blue) +
+        "（" + fmtScore(top.score) + "）· 跨組成本 " + fmtScore(d.cross_set_cost) + "</li>";
+    }
+    return '<details class="fold"><summary>點解揀呢組（合規檢查同框架分）</summary>' +
+      checkLinesFor(k, d.metrics, blueAvg, blueP75) +
+      '<ul class="check-list">' + extra + "</ul></details>";
   }
 
   function subPages(id, pages) {
@@ -140,27 +159,27 @@
   picksHtml += ["A", "B", "C", "D"].filter(function (k) { return sets[k]; }).map(function (k) {
     var pass = checks[k] && checks[k].pass;
     var s = sets[k];
-    var extra = "";
-    if (s.score != null) {
-      extra += "<li>框架分 " + Number(s.score).toFixed(4) +
-        (s.red_rank != null ? " · 紅球排名第 " + s.red_rank + "（候選 " + (candCounts[k] != null ? Number(candCounts[k]).toLocaleString() : "—") + " 組）" : "") + "</li>";
-    }
-    if (s.strategy_alone_top) {
-      var top = s.strategy_alone_top;
-      extra += "<li>單獨最高：" + (top.reds || []).map(pad).join(" ") + " + " + pad(top.blue) +
-        "（" + Number(top.score).toFixed(4) + "）· 跨組成本 " + (s.cross_set_cost != null ? Number(s.cross_set_cost).toFixed(4) : "—") + "</li>";
+    var d = {
+      score: s.score, red_rank: s.red_rank,
+      strategy_alone_top: s.strategy_alone_top, cross_set_cost: s.cross_set_cost,
+      metrics: (checks[k] && checks[k].metrics) || s.metrics
+    };
+    var fold = setDetailFold(k, d, candCounts[k], st.avg_blue_omission, st.blue_omission_p75);
+    if (!fold && d.metrics) {
+      // v1 pending generations have no scored detail; keep the plain
+      // compliance fold they always had.
+      fold = '<details class="fold"><summary>點解揀呢組（合規檢查同框架分）</summary>' +
+        checkLinesFor(k, d.metrics, st.avg_blue_omission, st.blue_omission_p75) + "</details>";
     }
     return '<p class="set-name">' + names[k] + ' <span class="tag ' + (pass ? "ok" : "bad") + '">' + (pass ? "✓ 符合框架定義" : "✗ 未符合定義") + "</span></p>" +
-      balls(s.reds, s.blue) +
-      '<details class="fold"><summary>點解揀呢組（合規檢查同框架分）</summary>' + checkLines(k) +
-      (extra ? '<ul class="check-list">' + extra + "</ul>" : "") + "</details>";
+      balls(s.reds, s.blue) + fold;
   }).join("");
   var genSeed = gen.seed_key || (gen.generation && gen.generation.seed_key);
   var genVer = gen.framework_version || (genSeed ? "ssq-v1" : "ssq-v2");
   var genMethod = genSeed
     ? "生成版本 " + esc(genVer) + "；seed <code>" + esc(genSeed) + "</code>"
     : "生成版本 " + esc(genVer) + "（純框架評分，全球最高分證明，無種子）" +
-      (cross.total_score != null ? "；框架總分 " + cross.total_score : "") +
+      (cross.total_score != null ? "；框架總分 " + fmtScore(cross.total_score) : "") +
       (cross.total_scaled_exact != null ? "；總縮放分 " + Number(cross.total_scaled_exact).toLocaleString() + "（scale " + Number(cross.scale || 0).toLocaleString() + "，等於證明最高分）" : "") +
       (searchInfo.search_nodes != null ? "；搜尋節點 " + Number(searchInfo.search_nodes).toLocaleString() : "");
   picksHtml += "<p>跨組檢查：distinct 紅球 " + (cross.distinct_reds || "—") + "（需 ≥20）、藍球不同 " + (cross.distinct_blues || "—") +
@@ -215,8 +234,10 @@
     var res = r.results || {};
     var rows = ["A", "B", "C", "D"].filter(function (k) { return res[k]; }).map(function (k) {
       var x = res[k];
+      var sd = (r.sets_detail || {})[k];
+      var fold = sd ? setDetailFold(k, sd, sd.candidate_count, sd.blue_avg_omission, sd.blue_omission_p75) : "";
       return '<p class="set-name">' + names[k] + " — 紅球命中 " + x.red_hits + (x.matched_reds && x.matched_reds.length ? "（" + x.matched_reds.map(pad).join(" ") + "）" : "") +
-        "、藍球" + (x.blue_hit ? "命中" : "未中") + "、" + (x.prize ? esc(x.prize) : "無獎") + "</p>" + balls(x.reds, x.blue, x.matched_reds);
+        "、藍球" + (x.blue_hit ? "命中" : "未中") + "、" + (x.prize ? esc(x.prize) : "無獎") + "</p>" + balls(x.reds, x.blue, x.matched_reds) + fold;
     }).join("");
     var src = (r.sources || []).map(function (s) { return esc(s.name || ""); }).filter(Boolean).join("、");
     var body = "<p>開獎號碼：</p>" + balls(r.winning_reds, r.winning_blue) + rows +
@@ -577,7 +598,7 @@
         "<p>v2 自 26146 起用純框架評分生成（全部組合逐一計分，揀全球最高分），門檻同 v1 相同。配對比較（兩版都成功生成嘅 " + esc((sc.window || {}).paired_draws || "") + " 期）：</p>" +
         '<div class="table-scroll"><table><tr><th>指標</th><th class="num">v1 抽樣版</th><th class="num">v2 評分版</th><th class="num">理論值</th></tr>' +
         "<tr><td>每期四注紅球總命中（平均）</td><td class='num'>" + at.v1 + "</td><td class='num'>" + at.v2_scored + "</td><td class='num'>" + at.theory + "</td></tr>" +
-        "<tr><td>框架總分（平均）</td><td class='num'>" + fs.v1 + "</td><td class='num'>" + fs.v2_scored + "</td><td class='num'>—</td></tr>" +
+        "<tr><td>框架總分（平均）</td><td class='num'>" + fmtScore(fs.v1) + "</td><td class='num'>" + fmtScore(fs.v2_scored) + "</td><td class='num'>—</td></tr>" +
         "<tr><td>生成失敗期數</td><td class='num'>" + gf.v1 + "</td><td class='num'>" + gf.v2_scored + "</td><td class='num'>—</td></tr>" +
         "</table></div>" +
         "<p>命中差距喺噪音範圍（配對差 z −0.80），兩版中獎期望冇可靠分別，唔聲稱 v2 中獎機會高啲；v2 價值係號碼名副其實係框架最高分、重跑必得同一答案、冇生成失敗。</p></div>";

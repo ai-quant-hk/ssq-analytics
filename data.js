@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "雙色球量化分析系統",
  "site_subtitle": "SSQ Analytics",
- "updated_at": "2026-12-21 09:56 HKT",
+ "updated_at": "2026-12-21 14:29 HKT",
  "framework_version": "SSQ v2（26146 起）",
  "version_approval": {
   "approved_version": "ssq-v2",
@@ -2268,7 +2268,182 @@ window.SITE_DATA = {
     "C": "+2.470"
    },
    "original_prose_preserved": true
-  }
+  },
+  "sets_detail": {
+   "A": {
+    "score": 0.2881,
+    "red_rank": 1,
+    "candidate_count": 148748,
+    "strategy_alone_top": {
+     "reds": [
+      7,
+      8,
+      14,
+      17,
+      27,
+      30
+     ],
+     "blue": 15,
+     "score": 0.2881
+    },
+    "cross_set_cost": 0.0,
+    "metrics": {
+     "sum": 103,
+     "odd": 3,
+     "zones": [
+      2,
+      2,
+      2
+     ],
+     "span": 23,
+     "max_run": 2,
+     "consecutive_pairs": 1,
+     "avg_red_omission": 2,
+     "overall_avg_red_omission": 3.909,
+     "red_omission_top8_count": 1,
+     "avg_red_last50": 9.333,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 2,
+     "blue_omission": 14,
+     "blue_last50": 2,
+     "popularity_score": 4,
+     "reds_ge_27": 2,
+     "reds_gt_31": 0
+    },
+    "blue_avg_omission": 15.062,
+    "blue_omission_p75": 21
+   },
+   "B": {
+    "score": 31.1568,
+    "red_rank": 1,
+    "candidate_count": 38694,
+    "strategy_alone_top": {
+     "reds": [
+      2,
+      11,
+      19,
+      25,
+      26,
+      29
+     ],
+     "blue": 7,
+     "score": 31.1568
+    },
+    "cross_set_cost": 0.0,
+    "metrics": {
+     "sum": 112,
+     "odd": 4,
+     "zones": [
+      2,
+      1,
+      3
+     ],
+     "span": 27,
+     "max_run": 2,
+     "consecutive_pairs": 1,
+     "avg_red_omission": 9.333,
+     "overall_avg_red_omission": 3.909,
+     "red_omission_top8_count": 6,
+     "avg_red_last50": 8.667,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 1,
+     "blue_omission": 47,
+     "blue_last50": 1,
+     "popularity_score": 1,
+     "reds_ge_27": 1,
+     "reds_gt_31": 0
+    },
+    "blue_avg_omission": 15.062,
+    "blue_omission_p75": 21
+   },
+   "C": {
+    "score": 46.1288,
+    "red_rank": 2,
+    "candidate_count": 18453,
+    "strategy_alone_top": {
+     "reds": [
+      4,
+      10,
+      14,
+      22,
+      26,
+      30
+     ],
+     "blue": 12,
+     "score": 46.1393
+    },
+    "cross_set_cost": 0.0104,
+    "metrics": {
+     "sum": 105,
+     "odd": 1,
+     "zones": [
+      2,
+      2,
+      2
+     ],
+     "span": 26,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 2,
+     "overall_avg_red_omission": 3.909,
+     "red_omission_top8_count": 1,
+     "avg_red_last50": 13.833,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 6,
+     "blue_omission": 8,
+     "blue_last50": 6,
+     "popularity_score": 1,
+     "reds_ge_27": 1,
+     "reds_gt_31": 0
+    },
+    "blue_avg_omission": 15.062,
+    "blue_omission_p75": 21
+   },
+   "D": {
+    "score": 6.0128,
+    "red_rank": 4,
+    "candidate_count": 282673,
+    "strategy_alone_top": {
+     "reds": [
+      1,
+      14,
+      27,
+      29,
+      31,
+      33
+     ],
+     "blue": 1,
+     "score": 6.0229
+    },
+    "cross_set_cost": 0.0102,
+    "metrics": {
+     "sum": 124,
+     "odd": 6,
+     "zones": [
+      2,
+      0,
+      4
+     ],
+     "span": 32,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 3.333,
+     "overall_avg_red_omission": 3.909,
+     "red_omission_top8_count": 1,
+     "avg_red_last50": 8.167,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 0,
+     "blue_omission": 4,
+     "blue_last50": 1,
+     "popularity_score": 0,
+     "reds_ge_27": 4,
+     "reds_gt_31": 1
+    },
+    "blue_avg_omission": 15.062,
+    "blue_omission_p75": 21
+   }
+  },
+  "sets_detail_backfill_2026_12_21": "用戶 2026-12-21 批准「覆盤保留排名解釋」後回填：以 3,542 期基準（至 26145）重跑 engine_ssq_scored.make_sets_scored，生成四組同 26146 已發推介逐號一致、score/red_rank/strategy_alone_top/cross_set_cost/metrics 同 generation_26146 逐項一致、candidate_counts 同 generation_26146.search 一致，先寫入 sets_detail（含生成時藍球門檻 blue_avg_omission/blue_omission_p75）。原有欄位（results/cumulative/definition_checks/structural_inspection 等）冇改動。"
  },
  "reviews": [
   {
@@ -6079,7 +6254,182 @@ window.SITE_DATA = {
      "C": "+2.470"
     },
     "original_prose_preserved": true
-   }
+   },
+   "sets_detail": {
+    "A": {
+     "score": 0.2881,
+     "red_rank": 1,
+     "candidate_count": 148748,
+     "strategy_alone_top": {
+      "reds": [
+       7,
+       8,
+       14,
+       17,
+       27,
+       30
+      ],
+      "blue": 15,
+      "score": 0.2881
+     },
+     "cross_set_cost": 0.0,
+     "metrics": {
+      "sum": 103,
+      "odd": 3,
+      "zones": [
+       2,
+       2,
+       2
+      ],
+      "span": 23,
+      "max_run": 2,
+      "consecutive_pairs": 1,
+      "avg_red_omission": 2,
+      "overall_avg_red_omission": 3.909,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 9.333,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 2,
+      "blue_omission": 14,
+      "blue_last50": 2,
+      "popularity_score": 4,
+      "reds_ge_27": 2,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 15.062,
+     "blue_omission_p75": 21
+    },
+    "B": {
+     "score": 31.1568,
+     "red_rank": 1,
+     "candidate_count": 38694,
+     "strategy_alone_top": {
+      "reds": [
+       2,
+       11,
+       19,
+       25,
+       26,
+       29
+      ],
+      "blue": 7,
+      "score": 31.1568
+     },
+     "cross_set_cost": 0.0,
+     "metrics": {
+      "sum": 112,
+      "odd": 4,
+      "zones": [
+       2,
+       1,
+       3
+      ],
+      "span": 27,
+      "max_run": 2,
+      "consecutive_pairs": 1,
+      "avg_red_omission": 9.333,
+      "overall_avg_red_omission": 3.909,
+      "red_omission_top8_count": 6,
+      "avg_red_last50": 8.667,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 1,
+      "blue_omission": 47,
+      "blue_last50": 1,
+      "popularity_score": 1,
+      "reds_ge_27": 1,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 15.062,
+     "blue_omission_p75": 21
+    },
+    "C": {
+     "score": 46.1288,
+     "red_rank": 2,
+     "candidate_count": 18453,
+     "strategy_alone_top": {
+      "reds": [
+       4,
+       10,
+       14,
+       22,
+       26,
+       30
+      ],
+      "blue": 12,
+      "score": 46.1393
+     },
+     "cross_set_cost": 0.0104,
+     "metrics": {
+      "sum": 105,
+      "odd": 1,
+      "zones": [
+       2,
+       2,
+       2
+      ],
+      "span": 26,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 2,
+      "overall_avg_red_omission": 3.909,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 13.833,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 6,
+      "blue_omission": 8,
+      "blue_last50": 6,
+      "popularity_score": 1,
+      "reds_ge_27": 1,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 15.062,
+     "blue_omission_p75": 21
+    },
+    "D": {
+     "score": 6.0128,
+     "red_rank": 4,
+     "candidate_count": 282673,
+     "strategy_alone_top": {
+      "reds": [
+       1,
+       14,
+       27,
+       29,
+       31,
+       33
+      ],
+      "blue": 1,
+      "score": 6.0229
+     },
+     "cross_set_cost": 0.0102,
+     "metrics": {
+      "sum": 124,
+      "odd": 6,
+      "zones": [
+       2,
+       0,
+       4
+      ],
+      "span": 32,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 3.333,
+      "overall_avg_red_omission": 3.909,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 8.167,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 0,
+      "blue_omission": 4,
+      "blue_last50": 1,
+      "popularity_score": 0,
+      "reds_ge_27": 4,
+      "reds_gt_31": 1
+     },
+     "blue_avg_omission": 15.062,
+     "blue_omission_p75": 21
+    }
+   },
+   "sets_detail_backfill_2026_12_21": "用戶 2026-12-21 批准「覆盤保留排名解釋」後回填：以 3,542 期基準（至 26145）重跑 engine_ssq_scored.make_sets_scored，生成四組同 26146 已發推介逐號一致、score/red_rank/strategy_alone_top/cross_set_cost/metrics 同 generation_26146 逐項一致、candidate_counts 同 generation_26146.search 一致，先寫入 sets_detail（含生成時藍球門檻 blue_avg_omission/blue_omission_p75）。原有欄位（results/cumulative/definition_checks/structural_inspection 等）冇改動。"
   }
  ],
  "backtest": {
