@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Generate data.js for the public SSQ Analytics site from the SSQ ledger.
 
-Sources of truth:
-  ~/workspace/ssq/ledger_ssq.json      (framework, picks, reviews, backtest)
-  ~/workspace/ssq/draws_current.json   (draw snapshot, engine default)
+Sources of truth: the SSQ ledger (framework, picks, reviews, backtest)
+and the verified draw snapshot in the local workspace.
 """
 import json
 import sys
