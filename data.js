@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "雙色球量化分析系統",
  "site_subtitle": "SSQ Analytics",
- "updated_at": "2026-12-27 21:47 HKT",
+ "updated_at": "2026-12-29 21:47 HKT",
  "framework_version": "SSQ v2（26146 起）",
  "version_approval": {
   "approved_version": "ssq-v2",
@@ -47,28 +47,28 @@ window.SITE_DATA = {
    "note": "26143-26145 complete; v1 closed at 26145"
   },
   "ssq-v2": {
-   "issues_reviewed": 4,
-   "tickets": 16,
-   "total_red_hits": 19,
+   "issues_reviewed": 5,
+   "tickets": 20,
+   "total_red_hits": 23,
    "blue_hits": 2,
    "any_prize_tickets": 2,
    "note": "starts at 26146"
   }
  },
  "honesty": "雙色球每期獨立隨機開獎，頭獎機率 1/17,721,088，任何獎項機率約 6.71%。300 期回測顯示冇任何策略可靠地贏過隨機；本系統價值係紀律、結構合規同量度覆盤，唔係預測優勢。推介屬分析量度，唔係投注建議。",
- "pending_issue": "26150",
- "pending_date": "2026-12-29",
+ "pending_issue": "26151",
+ "pending_date": "2026-12-31",
  "generation": {
   "framework_version": "ssq-v2",
   "seed_key": null,
   "seed_note": "v2 無種子：確定性全域評分生成，公式版本 ssq-v2-scored-1",
   "formula_version": "ssq-v2-scored-1",
   "generation_call": "engine_ssq_scored.make_sets_scored(engine_ssq.load_draws())",
-  "based_on_latest_issue": "2026149",
-  "based_on_latest_date": "2026-12-27",
-  "draws_used": 3546,
+  "based_on_latest_issue": "2026150",
+  "based_on_latest_date": "2026-12-29",
+  "draws_used": 3547,
   "stats": {
-   "draws": 3546,
+   "draws": 3547,
    "first": {
     "issue": "2003001",
     "date": "2003-02-23",
@@ -83,19 +83,19 @@ window.SITE_DATA = {
     "blue": 11
    },
    "latest": {
-    "issue": "2026149",
-    "date": "2026-12-27",
+    "issue": "2026150",
+    "date": "2026-12-29",
     "reds": [
-     2,
-     6,
-     17,
-     19,
-     24,
-     27
+     5,
+     7,
+     15,
+     18,
+     27,
+     32
     ],
-    "blue": 12
+    "blue": 3
    },
-   "red_chi_square_df32": 46.67,
+   "red_chi_square_df32": 46.82,
    "blue_chi_square_df15": 8.2,
    "red_freq_top": [
     [
@@ -124,7 +124,7 @@ window.SITE_DATA = {
     ],
     [
      18,
-     672
+     673
     ],
     [
      2,
@@ -212,77 +212,77 @@ window.SITE_DATA = {
    "red_omission_top": [
     [
      26,
-     14
+     15
     ],
     [
      8,
-     10
+     11
     ],
     [
      16,
-     10
+     11
     ],
     [
      12,
-     9
-    ],
-    [
-     18,
-     9
+     10
     ],
     [
      20,
-     8
+     9
     ],
     [
      28,
-     8
+     9
     ],
     [
      1,
-     7
+     8
     ],
     [
      3,
+     8
+    ],
+    [
+     21,
      7
     ],
     [
-     5,
-     7
+     30,
+     6
     ]
    ],
    "blue_omission_top": [
     [
      7,
-     51
+     52
     ],
     [
      16,
-     41
+     42
     ],
     [
      6,
-     40
+     41
     ],
     [
      4,
-     30
+     31
     ],
     [
      9,
-     25
+     26
     ],
     [
      15,
-     18
+     19
     ],
     [
      11,
-     17
+     18
     ],
     [
      5,
-     13
+     14
     ]
    ],
    "red_last50_top": [
@@ -291,27 +291,27 @@ window.SITE_DATA = {
      15
     ],
     [
-     4,
-     14
-    ],
-    [
      10,
      14
     ],
     [
+     4,
+     13
+    ],
+    [
      13,
-     14
+     13
     ],
     [
      22,
-     14
+     13
+    ],
+    [
+     27,
+     12
     ],
     [
      2,
-     11
-    ],
-    [
-     9,
      11
     ],
     [
@@ -319,11 +319,11 @@ window.SITE_DATA = {
      11
     ],
     [
-     27,
-     11
+     5,
+     10
     ],
     [
-     11,
+     9,
      10
     ]
    ],
@@ -333,6 +333,10 @@ window.SITE_DATA = {
      8
     ],
     [
+     3,
+     5
+    ],
+    [
      8,
      5
     ],
@@ -345,15 +349,11 @@ window.SITE_DATA = {
      5
     ],
     [
-     3,
-     4
+     2,
+     3
     ],
     [
      4,
-     4
-    ],
-    [
-     2,
      3
     ],
     [
@@ -362,56 +362,56 @@ window.SITE_DATA = {
     ]
    ],
    "sum_mean": 101.0,
-   "sum_median": 101.0,
+   "sum_median": 101,
    "sum_p10_p90": [
     74,
     128
    ],
    "span_mean": 24.26,
-   "avg_red_omission": 4.152,
+   "avg_red_omission": 4.091,
    "avg_red_last50": 9.091
   },
   "generation": {
    "seed_key": null,
    "generator": "ssq-v2-scored-deterministic (formula ssq-v2-scored-1; thresholds and scores = v1 definitions, exact scaled arithmetic)",
-   "based_on_latest_issue": "2026149",
-   "based_on_latest_date": "2026-12-27",
+   "based_on_latest_issue": "2026150",
+   "based_on_latest_date": "2026-12-29",
    "sets": {
     "A": {
      "reds": [
+      1,
       7,
-      8,
-      14,
       17,
-      27,
-      30
+      18,
+      26,
+      32
      ],
      "blue": 11,
-     "score": 0.3753,
+     "score": 0.329,
      "metrics": {
-      "sum": 103,
+      "sum": 101,
       "odd": 3,
       "zones": [
        2,
        2,
        2
       ],
-      "span": 23,
+      "span": 31,
       "max_run": 2,
       "consecutive_pairs": 1,
-      "avg_red_omission": 4.167,
-      "overall_avg_red_omission": 4.152,
-      "red_omission_top8_count": 1,
-      "avg_red_last50": 9.167,
+      "avg_red_omission": 4,
+      "overall_avg_red_omission": 4.091,
+      "red_omission_top8_count": 2,
+      "avg_red_last50": 8.333,
       "overall_avg_red_last50": 9.091,
-      "red_last50_top10_count": 3,
-      "blue_omission": 17,
+      "red_last50_top10_count": 0,
+      "blue_omission": 18,
       "blue_last50": 5,
-      "popularity_score": 4,
-      "reds_ge_27": 2,
-      "reds_gt_31": 0
+      "popularity_score": 2,
+      "reds_ge_27": 1,
+      "reds_gt_31": 1
      },
-     "red_rank": 1,
+     "red_rank": 8,
      "strategy_alone_top": {
       "reds": [
        7,
@@ -422,42 +422,42 @@ window.SITE_DATA = {
        30
       ],
       "blue": 11,
-      "score": 0.3753
+      "score": 0.3442
      },
-     "cross_set_cost": 0.0
+     "cross_set_cost": 0.0152
     },
     "B": {
      "reds": [
       8,
       12,
       16,
-      18,
       20,
-      26
+      26,
+      28
      ],
      "blue": 7,
-     "score": 32.6397,
+     "score": 33.6351,
      "metrics": {
-      "sum": 100,
+      "sum": 110,
       "odd": 0,
       "zones": [
        1,
-       4,
-       1
+       3,
+       2
       ],
-      "span": 18,
+      "span": 20,
       "max_run": 1,
       "consecutive_pairs": 0,
-      "avg_red_omission": 10,
-      "overall_avg_red_omission": 4.152,
+      "avg_red_omission": 10.833,
+      "overall_avg_red_omission": 4.091,
       "red_omission_top8_count": 6,
       "avg_red_last50": 6.667,
       "overall_avg_red_last50": 9.091,
       "red_last50_top10_count": 0,
-      "blue_omission": 51,
+      "blue_omission": 52,
       "blue_last50": 0,
       "popularity_score": 3,
-      "reds_ge_27": 0,
+      "reds_ge_27": 1,
       "reds_gt_31": 0
      },
      "red_rank": 1,
@@ -466,77 +466,77 @@ window.SITE_DATA = {
        8,
        12,
        16,
-       18,
        20,
-       26
+       26,
+       28
       ],
       "blue": 7,
-      "score": 32.6397
+      "score": 33.6351
      },
      "cross_set_cost": 0.0
     },
     "C": {
      "reds": [
-      2,
       4,
       10,
       13,
       22,
+      27,
       30
      ],
      "blue": 12,
-     "score": 47.795,
+     "score": 47.1282,
      "metrics": {
-      "sum": 81,
-      "odd": 1,
+      "sum": 106,
+      "odd": 2,
       "zones": [
-       3,
        2,
-       1
+       2,
+       2
       ],
-      "span": 28,
+      "span": 26,
       "max_run": 1,
       "consecutive_pairs": 0,
-      "avg_red_omission": 1.667,
-      "overall_avg_red_omission": 4.152,
+      "avg_red_omission": 2.5,
+      "overall_avg_red_omission": 4.091,
       "red_omission_top8_count": 0,
-      "avg_red_last50": 13.667,
+      "avg_red_last50": 13.333,
       "overall_avg_red_last50": 9.091,
       "red_last50_top10_count": 6,
-      "blue_omission": 0,
+      "blue_omission": 1,
       "blue_last50": 8,
       "popularity_score": 1,
-      "reds_ge_27": 1,
+      "reds_ge_27": 2,
       "reds_gt_31": 0
      },
      "red_rank": 1,
      "strategy_alone_top": {
       "reds": [
-       2,
        4,
        10,
        13,
        22,
+       27,
        30
       ],
       "blue": 12,
-      "score": 47.795
+      "score": 47.1282
      },
      "cross_set_cost": 0.0
     },
     "D": {
      "reds": [
       1,
-      22,
+      14,
       27,
       29,
       31,
       33
      ],
      "blue": 1,
-     "score": 6.0224,
+     "score": 6.0226,
      "metrics": {
-      "sum": 143,
+      "sum": 135,
       "odd": 5,
       "zones": [
        1,
@@ -546,19 +546,19 @@ window.SITE_DATA = {
       "span": 32,
       "max_run": 1,
       "consecutive_pairs": 0,
-      "avg_red_omission": 2.333,
-      "overall_avg_red_omission": 4.152,
+      "avg_red_omission": 3.667,
+      "overall_avg_red_omission": 4.091,
       "red_omission_top8_count": 1,
-      "avg_red_last50": 9.5,
+      "avg_red_last50": 9,
       "overall_avg_red_last50": 9.091,
       "red_last50_top10_count": 2,
-      "blue_omission": 8,
+      "blue_omission": 9,
       "blue_last50": 1,
       "popularity_score": 0,
       "reds_ge_27": 4,
       "reds_gt_31": 1
      },
-     "red_rank": 2,
+     "red_rank": 1,
      "strategy_alone_top": {
       "reds": [
        1,
@@ -569,64 +569,64 @@ window.SITE_DATA = {
        33
       ],
       "blue": 1,
-      "score": 6.0227
+      "score": 6.0226
      },
-     "cross_set_cost": 0.0003
+     "cross_set_cost": 0.0
     }
    },
    "cross_set": {
-    "distinct_reds": 20,
+    "distinct_reds": 21,
     "distinct_blues": 4,
     "pairwise_red_overlap": {
      "A-B": 1,
-     "A-C": 1,
+     "A-C": 0,
      "A-D": 1,
      "B-C": 0,
      "B-D": 0,
      "C-D": 1
     },
     "max_pairwise_red_overlap": 1,
-    "total_score": 86.8324,
+    "total_score": 87.1149,
     "optimality": "proven global optimum of total score over all threshold-passing, cross-set-compliant quadruples (branch-and-bound with valid upper bounds + lexicographic tie-break phase; blue assignment solved exactly, independent of reds by separability)",
-    "total_scaled_exact": 147795702,
-    "scale": 1702080
+    "total_scaled_exact": 148318296,
+    "scale": 1702560
    },
    "search": {
     "method": "branch-and-bound optimum + lexicographic phase (proven global optimum)",
     "candidate_counts": {
      "A": 148748,
-     "B": 40076,
-     "C": 14015,
+     "B": 47761,
+     "C": 9594,
      "D": 282673
     },
-    "optimal_red_total_scaled": 116849760,
-    "unconstrained_top_red_total_scaled": 116850240,
-    "cross_set_cost_scaled": 480,
+    "optimal_red_total_scaled": 117076320,
+    "unconstrained_top_red_total_scaled": 117102240,
+    "cross_set_cost_scaled": 25920,
     "phase1": {
      "b_nodes": 1,
-     "bc_nodes": 2,
-     "a_iterations": 1,
-     "d_scan_steps": 2,
-     "greedy_total_scaled": 116849760,
+     "bc_nodes": 1,
+     "a_iterations": 0,
+     "d_scan_steps": 0,
+     "greedy_total_scaled": 117076320,
      "phase1_example_ranks": [
+      7,
       0,
       0,
-      0,
-      1
+      0
      ]
     },
     "phase2": {
-     "a_checked": 1,
+     "a_checked": 4,
      "b_checked": 1,
      "c_checked": 1,
      "filtered_counts": [
+      8,
       1,
       1,
-      3,
-      2
+      7
      ]
     },
-    "search_nodes": 9
+    "search_nodes": 8
    },
    "eligible_blues": {
     "A": [
@@ -651,7 +651,6 @@ window.SITE_DATA = {
     ],
     "C": [
      3,
-     4,
      8,
      11,
      12,
@@ -660,16 +659,335 @@ window.SITE_DATA = {
     "D": [
      1,
      2,
-     3,
      4,
      5,
      7,
      10,
      11,
+     12,
      13,
      14,
      15
     ]
+   }
+  },
+  "definition_checks": {
+   "A": {
+    "pass": true,
+    "metrics": {
+     "sum": 101,
+     "odd": 3,
+     "zones": [
+      2,
+      2,
+      2
+     ],
+     "span": 31,
+     "max_run": 2,
+     "consecutive_pairs": 1,
+     "avg_red_omission": 4,
+     "overall_avg_red_omission": 4.091,
+     "red_omission_top8_count": 2,
+     "avg_red_last50": 8.333,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 0,
+     "blue_omission": 18,
+     "blue_last50": 5,
+     "popularity_score": 2,
+     "reds_ge_27": 1,
+     "reds_gt_31": 1
+    }
+   },
+   "B": {
+    "pass": true,
+    "metrics": {
+     "sum": 110,
+     "odd": 0,
+     "zones": [
+      1,
+      3,
+      2
+     ],
+     "span": 20,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 10.833,
+     "overall_avg_red_omission": 4.091,
+     "red_omission_top8_count": 6,
+     "avg_red_last50": 6.667,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 0,
+     "blue_omission": 52,
+     "blue_last50": 0,
+     "popularity_score": 3,
+     "reds_ge_27": 1,
+     "reds_gt_31": 0
+    }
+   },
+   "C": {
+    "pass": true,
+    "metrics": {
+     "sum": 106,
+     "odd": 2,
+     "zones": [
+      2,
+      2,
+      2
+     ],
+     "span": 26,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 2.5,
+     "overall_avg_red_omission": 4.091,
+     "red_omission_top8_count": 0,
+     "avg_red_last50": 13.333,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 6,
+     "blue_omission": 1,
+     "blue_last50": 8,
+     "popularity_score": 1,
+     "reds_ge_27": 2,
+     "reds_gt_31": 0
+    }
+   },
+   "D": {
+    "pass": true,
+    "metrics": {
+     "sum": 135,
+     "odd": 5,
+     "zones": [
+      1,
+      1,
+      4
+     ],
+     "span": 32,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 3.667,
+     "overall_avg_red_omission": 4.091,
+     "red_omission_top8_count": 1,
+     "avg_red_last50": 9,
+     "overall_avg_red_last50": 9.091,
+     "red_last50_top10_count": 2,
+     "blue_omission": 9,
+     "blue_last50": 1,
+     "popularity_score": 0,
+     "reds_ge_27": 4,
+     "reds_gt_31": 1
+    }
+   }
+  },
+  "reproducibility": {
+   "method": "deterministic-rerun",
+   "identical": true,
+   "gen_seconds": [
+    0.4,
+    0.4
+   ],
+   "optimality": {
+    "total_scaled_exact": 148318296,
+    "optimal_red_total_scaled": 117076320,
+    "blue_total_scaled": 31241976,
+    "match": true,
+    "candidate_counts": {
+     "A": 148748,
+     "B": 47761,
+     "C": 9594,
+     "D": 282673
+    },
+    "cross_set_cost_scaled": 25920,
+    "search_nodes": 8,
+    "detail": "總分等於分支定界證明嘅全球最高（total_scaled_exact = optimal_red_total_scaled + blue_total_scaled），同分字典序由phase2保證，每組strategy_pass通過"
+   }
+  },
+  "repetition_vs_26150": {
+   "A": {
+    "same_as_26150": false,
+    "red_overlap_with_26150_same_strategy": 2
+   },
+   "B": {
+    "same_as_26150": false,
+    "red_overlap_with_26150_same_strategy": 5
+   },
+   "C": {
+    "same_as_26150": false,
+    "red_overlap_with_26150_same_strategy": 5
+   },
+   "D": {
+    "same_as_26150": false,
+    "red_overlap_with_26150_same_strategy": 5
+   }
+  }
+ },
+ "latest_review": {
+  "issue": "26150",
+  "issue_full": "2026150",
+  "draw_date": "2026-12-29",
+  "reviewed_at": "2026-12-29T21:52:00+08:00",
+  "framework_version": "ssq-v2",
+  "winning_reds": [
+   5,
+   7,
+   15,
+   18,
+   27,
+   32
+  ],
+  "winning_blue": 3,
+  "sources": [
+   {
+    "name": "500.com datachart",
+    "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+    "reds": [
+     5,
+     7,
+     15,
+     18,
+     27,
+     32
+    ],
+    "blue": 3,
+    "date": "2026-12-29",
+    "prize_fields": "獎池/一二等獎注數金額/總投注額均為0（21:40 HKT 查核時未更新）"
+   },
+   {
+    "name": "一定牛 ydniu.com",
+    "url": "https://www.ydniu.com/open/ssqsjh-500.html",
+    "issue": "2026150",
+    "reds": [
+     5,
+     7,
+     15,
+     18,
+     27,
+     32
+    ],
+    "blue": 3,
+    "date": "2026-12-29",
+    "prize_fields": "只更新開獎號碼，未顯示一二等獎注數/金額、銷量、獎池"
+   },
+   {
+    "name": "中國福利彩票 cwl.gov.cn（官方，優先）",
+    "url": "https://www.cwl.gov.cn/",
+    "status": "被网宿云安全平台封鎖（首頁同 https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/ 均只顯示「网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...」，等候、重載、更換瀏覽環境後仍同一封鎖頁），未能取得官方公告對照；待封鎖解除後覆核"
+   }
+  ],
+  "sources_agree": true,
+  "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、一定牛）至21:42 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/未顯示，屬未更新而非實際為零）；本期四組無獎級，不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148/2026149 官方補核同樣仍封鎖，下期覆盤再試。",
+  "results": {
+   "A": {
+    "reds": [
+     7,
+     8,
+     14,
+     17,
+     27,
+     30
+    ],
+    "blue": 11,
+    "matched_reds": [
+     7,
+     27
+    ],
+    "red_hits": 2,
+    "blue_hit": false,
+    "prize": null,
+    "fixed_prize_cny": 0,
+    "floating_prize_cny": null
+   },
+   "B": {
+    "reds": [
+     8,
+     12,
+     16,
+     18,
+     20,
+     26
+    ],
+    "blue": 7,
+    "matched_reds": [
+     18
+    ],
+    "red_hits": 1,
+    "blue_hit": false,
+    "prize": null,
+    "fixed_prize_cny": 0,
+    "floating_prize_cny": null
+   },
+   "C": {
+    "reds": [
+     2,
+     4,
+     10,
+     13,
+     22,
+     30
+    ],
+    "blue": 12,
+    "matched_reds": [],
+    "red_hits": 0,
+    "blue_hit": false,
+    "prize": null,
+    "fixed_prize_cny": 0,
+    "floating_prize_cny": null
+   },
+   "D": {
+    "reds": [
+     1,
+     22,
+     27,
+     29,
+     31,
+     33
+    ],
+    "blue": 1,
+    "matched_reds": [
+     27
+    ],
+    "red_hits": 1,
+    "blue_hit": false,
+    "prize": null,
+    "fixed_prize_cny": 0,
+    "floating_prize_cny": null
+   }
+  },
+  "cumulative": {
+   "issues_reviewed": 8,
+   "tickets": 32,
+   "total_red_hits": 36,
+   "blue_hits": 2,
+   "any_prize_tickets": 2
+  },
+  "theory_expectation": {
+   "total_red_hits_32_tickets": 34.9088,
+   "blue_hits_32_tickets": 2.0,
+   "any_prize_32_tickets": 2.1472,
+   "total_red_hits_4_tickets": 4.3636,
+   "blue_hits_4_tickets": 0.25,
+   "any_prize_4_tickets": 0.2684
+  },
+  "reproducibility": {
+   "method": "deterministic-rerun (v2, no seed)",
+   "identical": true,
+   "matches_issued_26150": true,
+   "gen_seconds": [
+    2.7,
+    0.4
+   ],
+   "optimality": {
+    "total_scaled_exact": 147795702,
+    "optimal_red_total_scaled": 116849760,
+    "blue_total_scaled": 30945942,
+    "match": true,
+    "candidate_counts": {
+     "A": 148748,
+     "B": 40076,
+     "C": 14015,
+     "D": 282673
+    },
+    "cross_set_cost_scaled": 480,
+    "search_nodes": 9,
+    "detail": "總分等於分支定界證明嘅全球最高（total_scaled_exact = optimal_red_total_scaled + blue_total_scaled），同分字典序由phase2保證，每組strategy_pass通過"
    }
   },
   "definition_checks": {
@@ -778,328 +1096,10 @@ window.SITE_DATA = {
     }
    }
   },
-  "reproducibility": {
-   "method": "deterministic-rerun",
-   "identical": true,
-   "gen_seconds": [
-    0.4,
-    0.4
-   ],
-   "optimality": {
-    "total_scaled_exact": 147795702,
-    "optimal_red_total_scaled": 116849760,
-    "blue_total_scaled": 30945942,
-    "match": true,
-    "candidate_counts": {
-     "A": 148748,
-     "B": 40076,
-     "C": 14015,
-     "D": 282673
-    },
-    "cross_set_cost_scaled": 480,
-    "search_nodes": 9,
-    "detail": "總分等於分支定界證明嘅全球最高（total_scaled_exact = optimal_red_total_scaled + blue_total_scaled），同分字典序由phase2保證，每組strategy_pass通過"
-   }
-  },
-  "repetition_vs_26149": {
-   "A": {
-    "same_as_26149": false,
-    "red_overlap_with_26149_same_strategy": 1
-   },
-   "B": {
-    "same_as_26149": false,
-    "red_overlap_with_26149_same_strategy": 4
-   },
-   "C": {
-    "same_as_26149": false,
-    "red_overlap_with_26149_same_strategy": 5
-   },
-   "D": {
-    "same_as_26149": false,
-    "red_overlap_with_26149_same_strategy": 5
-   }
-  }
- },
- "latest_review": {
-  "issue": "26149",
-  "issue_full": "2026149",
-  "draw_date": "2026-12-27",
-  "reviewed_at": "2026-12-27T21:52:00+08:00",
-  "framework_version": "ssq-v2",
-  "winning_reds": [
-   2,
-   6,
-   17,
-   19,
-   24,
-   27
-  ],
-  "winning_blue": 12,
-  "sources": [
-   {
-    "name": "500.com datachart",
-    "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
-    "reds": [
-     2,
-     6,
-     17,
-     19,
-     24,
-     27
-    ],
-    "blue": 12,
-    "date": "2026-12-27",
-    "prize_fields": "獎池/一二等獎注數金額/總投注額均為0（21:40 HKT 查核時未更新）"
-   },
-   {
-    "name": "樂彩網 17500.cn",
-    "url": "https://www.17500.cn/kj/list-ssq.html",
-    "detail_url": "https://www.17500.cn/kj/detail-ssq-2026149.html",
-    "issue": "2026149",
-    "reds": [
-     2,
-     6,
-     17,
-     19,
-     24,
-     27
-    ],
-    "blue": 12,
-    "date": "2026-12-27",
-    "prize_fields": "投注總額0、獎池滾存0、一二等獎注數/金額未顯示（只更新號碼，未更新金額/獎級）"
-   },
-   {
-    "name": "中國福利彩票 cwl.gov.cn（官方，優先）",
-    "url": "https://www.cwl.gov.cn/",
-    "status": "被网宿云安全平台封鎖（首頁同 https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/ 均只顯示「网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...」，等候、重載、更換瀏覽環境後仍同一封鎖頁），未能取得官方公告對照；待封鎖解除後覆核"
-   }
-  ],
-  "sources_agree": true,
-  "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、樂彩網）至21:46 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0，屬未更新而非實際為零）；本期C組0紅1藍中六等獎（固定獎按引擎權威表，派獎只適用單票≥¥20，紙上每注¥2唔合資格，六等獎翻番獎唔計入），不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148 官方補核同樣仍封鎖，下期覆盤再試。",
-  "results": {
-   "A": {
-    "reds": [
-     1,
-     7,
-     18,
-     22,
-     23,
-     32
-    ],
-    "blue": 11,
-    "matched_reds": [],
-    "red_hits": 0,
-    "blue_hit": false,
-    "prize": null,
-    "fixed_prize_cny": 0,
-    "floating_prize_cny": null
-   },
-   "B": {
-    "reds": [
-     6,
-     8,
-     16,
-     18,
-     24,
-     26
-    ],
-    "blue": 7,
-    "matched_reds": [
-     6,
-     24
-    ],
-    "red_hits": 2,
-    "blue_hit": false,
-    "prize": null,
-    "fixed_prize_cny": 0,
-    "floating_prize_cny": null
-   },
-   "C": {
-    "reds": [
-     4,
-     10,
-     13,
-     14,
-     22,
-     30
-    ],
-    "blue": 12,
-    "matched_reds": [],
-    "red_hits": 0,
-    "blue_hit": true,
-    "prize": "六等獎",
-    "fixed_prize_cny": 5,
-    "floating_prize_cny": null
-   },
-   "D": {
-    "reds": [
-     1,
-     14,
-     27,
-     29,
-     31,
-     33
-    ],
-    "blue": 1,
-    "matched_reds": [
-     27
-    ],
-    "red_hits": 1,
-    "blue_hit": false,
-    "prize": null,
-    "fixed_prize_cny": 0,
-    "floating_prize_cny": null
-   }
-  },
-  "cumulative": {
-   "issues_reviewed": 7,
-   "tickets": 28,
-   "total_red_hits": 32,
-   "blue_hits": 2,
-   "any_prize_tickets": 2
-  },
-  "theory_expectation": {
-   "total_red_hits_28_tickets": 30.5452,
-   "blue_hits_28_tickets": 1.75,
-   "any_prize_28_tickets": 1.8788,
-   "total_red_hits_4_tickets": 4.3636,
-   "blue_hits_4_tickets": 0.25,
-   "any_prize_4_tickets": 0.2684
-  },
-  "reproducibility": {
-   "method": "deterministic-rerun (v2, no seed)",
-   "identical": true,
-   "matches_issued_26149": true,
-   "gen_seconds": [
-    2.6,
-    0.4
-   ],
-   "optimality": {
-    "total_scaled_exact": 145933545,
-    "optimal_red_total_scaled": 117059520,
-    "blue_total_scaled": 28874025,
-    "match": true,
-    "candidate_counts": {
-     "A": 148748,
-     "B": 28401,
-     "C": 15724,
-     "D": 282673
-    },
-    "cross_set_cost_scaled": 32160,
-    "search_nodes": 47,
-    "detail": "總分等於分支定界證明嘅全球最高（total_scaled_exact = optimal_red_total_scaled + blue_total_scaled），同分字典序由phase2保證，每組strategy_pass通過"
-   }
-  },
-  "definition_checks": {
-   "A": {
-    "pass": true,
-    "metrics": {
-     "sum": 103,
-     "odd": 3,
-     "zones": [
-      2,
-      2,
-      2
-     ],
-     "span": 31,
-     "max_run": 2,
-     "consecutive_pairs": 1,
-     "avg_red_omission": 3.667,
-     "overall_avg_red_omission": 4.091,
-     "red_omission_top8_count": 1,
-     "avg_red_last50": 8.5,
-     "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 1,
-     "blue_omission": 16,
-     "blue_last50": 5,
-     "popularity_score": 2,
-     "reds_ge_27": 1,
-     "reds_gt_31": 1
-    }
-   },
-   "B": {
-    "pass": true,
-    "metrics": {
-     "sum": 98,
-     "odd": 0,
-     "zones": [
-      2,
-      2,
-      2
-     ],
-     "span": 20,
-     "max_run": 1,
-     "consecutive_pairs": 0,
-     "avg_red_omission": 9.5,
-     "overall_avg_red_omission": 4.091,
-     "red_omission_top8_count": 6,
-     "avg_red_last50": 6.833,
-     "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 0,
-     "blue_omission": 50,
-     "blue_last50": 0,
-     "popularity_score": 5,
-     "reds_ge_27": 0,
-     "reds_gt_31": 0
-    }
-   },
-   "C": {
-    "pass": true,
-    "metrics": {
-     "sum": 93,
-     "odd": 1,
-     "zones": [
-      2,
-      3,
-      1
-     ],
-     "span": 26,
-     "max_run": 2,
-     "consecutive_pairs": 1,
-     "avg_red_omission": 1.333,
-     "overall_avg_red_omission": 4.091,
-     "red_omission_top8_count": 0,
-     "avg_red_last50": 14,
-     "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 6,
-     "blue_omission": 1,
-     "blue_last50": 7,
-     "popularity_score": 2,
-     "reds_ge_27": 1,
-     "reds_gt_31": 0
-    }
-   },
-   "D": {
-    "pass": true,
-    "metrics": {
-     "sum": 135,
-     "odd": 5,
-     "zones": [
-      1,
-      1,
-      4
-     ],
-     "span": 32,
-     "max_run": 1,
-     "consecutive_pairs": 0,
-     "avg_red_omission": 2.667,
-     "overall_avg_red_omission": 4.091,
-     "red_omission_top8_count": 0,
-     "avg_red_last50": 9.333,
-     "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 1,
-     "blue_omission": 7,
-     "blue_last50": 1,
-     "popularity_score": 0,
-     "reds_ge_27": 4,
-     "reds_gt_31": 1
-    }
-   }
-  },
   "sets_detail": {
    "A": {
-    "score": 0.3438,
-    "red_rank": 13,
+    "score": 0.3753,
+    "red_rank": 1,
     "candidate_count": 148748,
     "strategy_alone_top": {
      "reds": [
@@ -1111,9 +1111,9 @@ window.SITE_DATA = {
       30
      ],
      "blue": 11,
-     "score": 0.3627
+     "score": 0.3753
     },
-    "cross_set_cost": 0.0189,
+    "cross_set_cost": 0.0,
     "metrics": {
      "sum": 103,
      "odd": 3,
@@ -1122,113 +1122,113 @@ window.SITE_DATA = {
       2,
       2
      ],
-     "span": 31,
+     "span": 23,
      "max_run": 2,
      "consecutive_pairs": 1,
-     "avg_red_omission": 3.667,
-     "overall_avg_red_omission": 4.091,
+     "avg_red_omission": 4.167,
+     "overall_avg_red_omission": 4.152,
      "red_omission_top8_count": 1,
-     "avg_red_last50": 8.5,
+     "avg_red_last50": 9.167,
      "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 1,
-     "blue_omission": 16,
+     "red_last50_top10_count": 3,
+     "blue_omission": 17,
      "blue_last50": 5,
-     "popularity_score": 2,
-     "reds_ge_27": 1,
-     "reds_gt_31": 1
+     "popularity_score": 4,
+     "reds_ge_27": 2,
+     "reds_gt_31": 0
     },
-    "blue_avg_omission": 16.312,
-    "blue_omission_p75": 24
+    "blue_avg_omission": 17.188,
+    "blue_omission_p75": 25
    },
    "B": {
-    "score": 31.9344,
+    "score": 32.6397,
     "red_rank": 1,
-    "candidate_count": 28401,
+    "candidate_count": 40076,
     "strategy_alone_top": {
      "reds": [
-      6,
       8,
+      12,
       16,
       18,
-      24,
+      20,
       26
      ],
      "blue": 7,
-     "score": 31.9344
+     "score": 32.6397
     },
     "cross_set_cost": 0.0,
     "metrics": {
-     "sum": 98,
+     "sum": 100,
      "odd": 0,
      "zones": [
-      2,
-      2,
-      2
+      1,
+      4,
+      1
      ],
-     "span": 20,
+     "span": 18,
      "max_run": 1,
      "consecutive_pairs": 0,
-     "avg_red_omission": 9.5,
-     "overall_avg_red_omission": 4.091,
+     "avg_red_omission": 10,
+     "overall_avg_red_omission": 4.152,
      "red_omission_top8_count": 6,
-     "avg_red_last50": 6.833,
+     "avg_red_last50": 6.667,
      "overall_avg_red_last50": 9.091,
      "red_last50_top10_count": 0,
-     "blue_omission": 50,
+     "blue_omission": 51,
      "blue_last50": 0,
-     "popularity_score": 5,
+     "popularity_score": 3,
      "reds_ge_27": 0,
      "reds_gt_31": 0
     },
-    "blue_avg_omission": 16.312,
-    "blue_omission_p75": 24
+    "blue_avg_omission": 17.188,
+    "blue_omission_p75": 25
    },
    "C": {
-    "score": 47.4615,
+    "score": 47.795,
     "red_rank": 1,
-    "candidate_count": 15724,
+    "candidate_count": 14015,
     "strategy_alone_top": {
      "reds": [
+      2,
       4,
       10,
       13,
-      14,
       22,
       30
      ],
      "blue": 12,
-     "score": 47.4615
+     "score": 47.795
     },
     "cross_set_cost": 0.0,
     "metrics": {
-     "sum": 93,
+     "sum": 81,
      "odd": 1,
      "zones": [
-      2,
       3,
+      2,
       1
      ],
-     "span": 26,
-     "max_run": 2,
-     "consecutive_pairs": 1,
-     "avg_red_omission": 1.333,
-     "overall_avg_red_omission": 4.091,
+     "span": 28,
+     "max_run": 1,
+     "consecutive_pairs": 0,
+     "avg_red_omission": 1.667,
+     "overall_avg_red_omission": 4.152,
      "red_omission_top8_count": 0,
-     "avg_red_last50": 14,
+     "avg_red_last50": 13.667,
      "overall_avg_red_last50": 9.091,
      "red_last50_top10_count": 6,
-     "blue_omission": 1,
-     "blue_last50": 7,
-     "popularity_score": 2,
+     "blue_omission": 0,
+     "blue_last50": 8,
+     "popularity_score": 1,
      "reds_ge_27": 1,
      "reds_gt_31": 0
     },
-    "blue_avg_omission": 16.312,
-    "blue_omission_p75": 24
+    "blue_avg_omission": 17.188,
+    "blue_omission_p75": 25
    },
    "D": {
-    "score": 6.0228,
-    "red_rank": 1,
+    "score": 6.0224,
+    "red_rank": 2,
     "candidate_count": 282673,
     "strategy_alone_top": {
      "reds": [
@@ -1240,11 +1240,11 @@ window.SITE_DATA = {
       33
      ],
      "blue": 1,
-     "score": 6.0228
+     "score": 6.0227
     },
-    "cross_set_cost": 0.0,
+    "cross_set_cost": 0.0003,
     "metrics": {
-     "sum": 135,
+     "sum": 143,
      "odd": 5,
      "zones": [
       1,
@@ -1254,41 +1254,41 @@ window.SITE_DATA = {
      "span": 32,
      "max_run": 1,
      "consecutive_pairs": 0,
-     "avg_red_omission": 2.667,
-     "overall_avg_red_omission": 4.091,
-     "red_omission_top8_count": 0,
-     "avg_red_last50": 9.333,
+     "avg_red_omission": 2.333,
+     "overall_avg_red_omission": 4.152,
+     "red_omission_top8_count": 1,
+     "avg_red_last50": 9.5,
      "overall_avg_red_last50": 9.091,
-     "red_last50_top10_count": 1,
-     "blue_omission": 7,
+     "red_last50_top10_count": 2,
+     "blue_omission": 8,
      "blue_last50": 1,
      "popularity_score": 0,
      "reds_ge_27": 4,
      "reds_gt_31": 1
     },
-    "blue_avg_omission": 16.312,
-    "blue_omission_p75": 24
+    "blue_avg_omission": 17.188,
+    "blue_omission_p75": 25
    }
   },
   "structural_inspection": {
    "definition_compliance": {
-    "A": "通過：奇數3（=3）、和值103（85–120，距最近邊界17）、三區2/2/2、跨度31（≥18，+13）、連號對1（≤1）、藍球11遺漏16（≤20.312，餘量4.312）",
-    "B": "通過：平均遺漏9.5（門檻6.545，精確邊際+2.955）、遺漏Top8有6個（≥2）、三區2/2/2、無三連、藍球07遺漏50（≥第75百分位24）",
-    "C": "通過：平均近50 14（門檻11.364，精確邊際+2.636）、近50 Top10有6個（≥2）、三區2/3/1、無三連、藍球12近50有7次（≥4）",
-    "D": "通過：熱門度0（≤2，餘量2）、連號對0（≤1）、≥27紅球4個、>31紅球1個、藍球01非熱門且非上期藍球13",
+    "A": "通過：奇數3（=3）、和值103（85–120，距最近邊界17）、三區2/2/2、跨度23（≥18，+5）、連號對1（≤1）、藍球11遺漏17（≤21.188，餘量4.188）",
+    "B": "通過：平均遺漏10（門檻6.642，精確邊際+3.358）、遺漏Top8有6個（≥2）、三區1/4/1、無三連、藍球07遺漏51（≥第75百分位25）",
+    "C": "通過：平均近50 13.667（門檻11.364，精確邊際+2.303）、近50 Top10有6個（≥2）、三區3/2/1、無三連、藍球12近50有8次（≥4）",
+    "D": "通過：熱門度0（≤2，餘量2）、連號對0（≤1）、≥27紅球4個、>31紅球1個、藍球01非熱門且非上期藍球12",
     "cross_set": "通過：distinct紅球20（下限20）、distinct藍球4、最大兩兩重疊1（≤1）",
-    "optimality": "通過：重跑 make_sets_scored 兩次逐字相同並同已發出號碼一致；總分85.7625等於分支定界證明嘅全球最高（total_scaled_exact 145,933,545 = 紅球最優117,059,520 + 藍球最優28,874,025），同分字典序正確，每組 strategy_pass 通過，唔屬實現錯誤",
+    "optimality": "通過：重跑 make_sets_scored 兩次逐字相同並同已發出號碼一致；總分86.8324等於分支定界證明嘅全球最高（total_scaled_exact 147,795,702 = 紅球最優116,849,760 + 藍球最優30,945,942），同分字典序正確，每組 strategy_pass 通過，唔屬實現錯誤",
     "exact_margins": {
-     "B_sum_omission": 57,
-     "total_omission": 135,
-     "B_margin_exact": 2.9545454545454546,
-     "B_margin_3dp": 2.955,
-     "C_sum_last50": 84,
+     "B_sum_omission": 60,
+     "total_omission": 137,
+     "B_margin_exact": 3.3575757575757574,
+     "B_margin_3dp": 3.358,
+     "C_sum_last50": 82,
      "total_last50": 300,
-     "C_margin_exact": 2.6363636363636362,
-     "C_margin_3dp": 2.636,
-     "blue_avg_omission": 16.312,
-     "blue_omission_p75": 24
+     "C_margin_exact": 2.303030303030303,
+     "C_margin_3dp": 2.303,
+     "blue_avg_omission": 17.188,
+     "blue_omission_p75": 25
     }
    },
    "cumulative_vs_theory": {
@@ -1375,169 +1375,169 @@ window.SITE_DATA = {
      "ssq-v2": {
       "per_strategy": {
        "A": {
-        "tickets": 4,
-        "red_hits": 1,
-        "theory_red_hits": 4.3636,
-        "se_total_red": 1.7356,
-        "z_red": -1.938,
+        "tickets": 5,
+        "red_hits": 3,
+        "theory_red_hits": 5.4545,
+        "se_total_red": 1.9405,
+        "z_red": -1.265,
         "blue_hits": 0,
-        "theory_blue": 0.25,
-        "se_blue": 0.4841,
-        "z_blue": -0.516,
+        "theory_blue": 0.3125,
+        "se_blue": 0.5413,
+        "z_blue": -0.577,
         "any_prize": 0,
-        "theory_any_prize": 0.2684,
-        "se_any_prize": 0.5004,
-        "z_any_prize": -0.536
+        "theory_any_prize": 0.3355,
+        "se_any_prize": 0.5595,
+        "z_any_prize": -0.6
        },
        "B": {
-        "tickets": 4,
-        "red_hits": 8,
-        "theory_red_hits": 4.3636,
-        "se_total_red": 1.7356,
-        "z_red": 2.095,
+        "tickets": 5,
+        "red_hits": 9,
+        "theory_red_hits": 5.4545,
+        "se_total_red": 1.9405,
+        "z_red": 1.827,
         "blue_hits": 0,
-        "theory_blue": 0.25,
-        "se_blue": 0.4841,
-        "z_blue": -0.516,
+        "theory_blue": 0.3125,
+        "se_blue": 0.5413,
+        "z_blue": -0.577,
         "any_prize": 0,
-        "theory_any_prize": 0.2684,
-        "se_any_prize": 0.5004,
-        "z_any_prize": -0.536
+        "theory_any_prize": 0.3355,
+        "se_any_prize": 0.5595,
+        "z_any_prize": -0.6
        },
        "C": {
-        "tickets": 4,
+        "tickets": 5,
         "red_hits": 5,
-        "theory_red_hits": 4.3636,
-        "se_total_red": 1.7356,
-        "z_red": 0.367,
+        "theory_red_hits": 5.4545,
+        "se_total_red": 1.9405,
+        "z_red": -0.234,
         "blue_hits": 2,
-        "theory_blue": 0.25,
-        "se_blue": 0.4841,
-        "z_blue": 3.615,
+        "theory_blue": 0.3125,
+        "se_blue": 0.5413,
+        "z_blue": 3.118,
         "any_prize": 2,
-        "theory_any_prize": 0.2684,
-        "se_any_prize": 0.5004,
-        "z_any_prize": 3.46
+        "theory_any_prize": 0.3355,
+        "se_any_prize": 0.5595,
+        "z_any_prize": 2.975
        },
        "D": {
-        "tickets": 4,
-        "red_hits": 5,
-        "theory_red_hits": 4.3636,
-        "se_total_red": 1.7356,
-        "z_red": 0.367,
+        "tickets": 5,
+        "red_hits": 6,
+        "theory_red_hits": 5.4545,
+        "se_total_red": 1.9405,
+        "z_red": 0.281,
         "blue_hits": 0,
-        "theory_blue": 0.25,
-        "se_blue": 0.4841,
-        "z_blue": -0.516,
+        "theory_blue": 0.3125,
+        "se_blue": 0.5413,
+        "z_blue": -0.577,
         "any_prize": 0,
-        "theory_any_prize": 0.2684,
-        "se_any_prize": 0.5004,
-        "z_any_prize": -0.536
+        "theory_any_prize": 0.3355,
+        "se_any_prize": 0.5595,
+        "z_any_prize": -0.6
        }
       },
       "total": {
-       "tickets": 16,
-       "red_hits": 19,
-       "theory_red_hits": 17.4544,
-       "se_red_total": 3.4712,
-       "z_red": 0.445,
+       "tickets": 20,
+       "red_hits": 23,
+       "theory_red_hits": 21.818,
+       "se_red_total": 3.8809,
+       "z_red": 0.305,
        "blue_hits": 2,
-       "theory_blue": 1.0,
-       "se_blue": 0.9682,
-       "z_blue": 1.033,
+       "theory_blue": 1.25,
+       "se_blue": 1.0825,
+       "z_blue": 0.693,
        "any_prize": 2,
-       "theory_any_prize": 1.0736,
-       "se_any_prize": 1.0008,
-       "z_any_prize": 0.926
+       "theory_any_prize": 1.342,
+       "se_any_prize": 1.1189,
+       "z_any_prize": 0.588
       }
      },
      "total": {
       "per_strategy": {
        "A": {
-        "tickets": 7,
-        "red_hits": 2,
-        "theory_red_hits": 7.6363,
-        "se_total_red": 2.296,
-        "z_red": -2.455,
+        "tickets": 8,
+        "red_hits": 4,
+        "theory_red_hits": 8.7272,
+        "se_total_red": 2.4545,
+        "z_red": -1.926,
         "blue_hits": 0,
-        "theory_blue": 0.4375,
-        "se_blue": 0.6404,
-        "z_blue": -0.683,
+        "theory_blue": 0.5,
+        "se_blue": 0.6847,
+        "z_blue": -0.73,
         "any_prize": 0,
-        "theory_any_prize": 0.4697,
-        "se_any_prize": 0.662,
-        "z_any_prize": -0.71
+        "theory_any_prize": 0.5368,
+        "se_any_prize": 0.7077,
+        "z_any_prize": -0.759
        },
        "B": {
-        "tickets": 7,
-        "red_hits": 12,
-        "theory_red_hits": 7.6363,
-        "se_total_red": 2.296,
-        "z_red": 1.901,
+        "tickets": 8,
+        "red_hits": 13,
+        "theory_red_hits": 8.7272,
+        "se_total_red": 2.4545,
+        "z_red": 1.741,
         "blue_hits": 0,
-        "theory_blue": 0.4375,
-        "se_blue": 0.6404,
-        "z_blue": -0.683,
+        "theory_blue": 0.5,
+        "se_blue": 0.6847,
+        "z_blue": -0.73,
         "any_prize": 0,
-        "theory_any_prize": 0.4697,
-        "se_any_prize": 0.662,
-        "z_any_prize": -0.71
+        "theory_any_prize": 0.5368,
+        "se_any_prize": 0.7077,
+        "z_any_prize": -0.759
        },
        "C": {
-        "tickets": 7,
+        "tickets": 8,
         "red_hits": 9,
-        "theory_red_hits": 7.6363,
-        "se_total_red": 2.296,
-        "z_red": 0.594,
+        "theory_red_hits": 8.7272,
+        "se_total_red": 2.4545,
+        "z_red": 0.111,
         "blue_hits": 2,
-        "theory_blue": 0.4375,
-        "se_blue": 0.6404,
-        "z_blue": 2.44,
+        "theory_blue": 0.5,
+        "se_blue": 0.6847,
+        "z_blue": 2.191,
         "any_prize": 2,
-        "theory_any_prize": 0.4697,
-        "se_any_prize": 0.662,
-        "z_any_prize": 2.312
+        "theory_any_prize": 0.5368,
+        "se_any_prize": 0.7077,
+        "z_any_prize": 2.068
        },
        "D": {
-        "tickets": 7,
-        "red_hits": 9,
-        "theory_red_hits": 7.6363,
-        "se_total_red": 2.296,
-        "z_red": 0.594,
+        "tickets": 8,
+        "red_hits": 10,
+        "theory_red_hits": 8.7272,
+        "se_total_red": 2.4545,
+        "z_red": 0.519,
         "blue_hits": 0,
-        "theory_blue": 0.4375,
-        "se_blue": 0.6404,
-        "z_blue": -0.683,
+        "theory_blue": 0.5,
+        "se_blue": 0.6847,
+        "z_blue": -0.73,
         "any_prize": 0,
-        "theory_any_prize": 0.4697,
-        "se_any_prize": 0.662,
-        "z_any_prize": -0.71
+        "theory_any_prize": 0.5368,
+        "se_any_prize": 0.7077,
+        "z_any_prize": -0.759
        }
       },
       "total": {
-       "tickets": 28,
-       "red_hits": 32,
-       "theory_red_hits": 30.5452,
-       "se_red_total": 4.592,
-       "z_red": 0.317,
+       "tickets": 32,
+       "red_hits": 36,
+       "theory_red_hits": 34.9088,
+       "se_red_total": 4.909,
+       "z_red": 0.222,
        "blue_hits": 2,
-       "theory_blue": 1.75,
-       "se_blue": 1.2809,
-       "z_blue": 0.195,
+       "theory_blue": 2.0,
+       "se_blue": 1.3693,
+       "z_blue": 0.0,
        "any_prize": 2,
-       "theory_any_prize": 1.8788,
-       "se_any_prize": 1.3239,
-       "z_any_prize": 0.092
+       "theory_any_prize": 2.1472,
+       "se_any_prize": 1.4153,
+       "z_any_prize": -0.104
       }
      }
     },
-    "method_note": "紅球標準誤以單注超幾何標準差0.8678按獨立近似合成；四組同場開獎且兩兩重疊≤1，注間相關性令實際標準誤略有偏差。v2 只有4期（16注），逐組 z 只作噪音範圍參考，單期唔觸發改方向",
-    "interpretation": "本期四注紅球3對理論4.3636、藍球1對0.25、任意獎級1對0.2684。v1 累計（3期12注）：紅球13對13.0908、藍球0對0.75、任意獎級0對0.8052。v2 累計（4期16注）：紅球19對17.4544（z +0.445）、藍球2對1.0（z +1.033）、任意獎級2對1.0736（z +0.926）。總累計（v1+v2，7期28注）：紅球32對30.5452（z +0.317）、藍球2對1.75（z +0.195）、任意獎級2對1.8788（z +0.092），全部喺噪音範圍，無持續偏離證據。逐組小樣本 z（例如 C 藍球）只作噪音參考，唔觸發改方向。"
+    "method_note": "紅球標準誤以單注超幾何標準差0.8678按獨立近似合成；四組同場開獎且兩兩重疊≤1，注間相關性令實際標準誤略有偏差。v2 只有5期（20注），逐組 z 只作噪音範圍參考，單期唔觸發改方向",
+    "interpretation": "本期四注紅球4對理論4.3636、藍球0對0.25、任意獎級0對0.2684。v1 累計（3期12注）：紅球13對13.0908、藍球0對0.75、任意獎級0對0.8052。v2 累計（5期20注）：紅球23對21.818（z +0.305）、藍球2對1.25（z +0.693）、任意獎級2對1.342（z +0.588）。總累計（v1+v2，8期32注）：紅球36對34.9088（z +0.222）、藍球2對2.0（z +0.0）、任意獎級2對2.1472（z -0.104），全部喺噪音範圍，無持續偏離證據。逐組小樣本 z（例如 C 藍球）只作噪音參考，唔觸發改方向。"
    },
    "variant_backtests": {
     "window_200_v2": {
-     "from_issue": "2025101",
-     "to_issue": "2026149",
+     "from_issue": "2025102",
+     "to_issue": "2026150",
      "draws": 200,
      "method": "expanding window; ssq-v2 scored generation (phase-1 proven optimum example; lex phase skipped for backtest speed); variants share one prepare per target",
      "results": {
@@ -1547,8 +1547,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.11,
-          0.0655
+          1.12,
+          0.0654
          ],
          "blue_hit_rate": [
           0.05,
@@ -1561,8 +1561,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.08,
-          0.0593
+          1.075,
+          0.0591
          ],
          "blue_hit_rate": [
           0.06,
@@ -1575,22 +1575,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0596
+          1.195,
+          0.0599
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.075,
-          0.0632
+          1.08,
+          0.063
          ],
          "blue_hit_rate": [
           0.065,
@@ -1603,11 +1603,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.465,
-        0.1088
+        4.47,
+        0.1086
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 55,
+       "blue_hits_total": 48,
+       "any_prize_total": 54,
        "avg_distinct_reds": 20.32,
        "share_distinct_eq_20": 0.735
       },
@@ -1617,8 +1617,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.02,
-          0.062
+          1.025,
+          0.0622
          ],
          "blue_hit_rate": [
           0.05,
@@ -1631,8 +1631,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.075,
-          0.0596
+          1.07,
+          0.0594
          ],
          "blue_hit_rate": [
           0.06,
@@ -1645,22 +1645,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0592
+          1.195,
+          0.0595
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.06,
-          0.0603
+          1.065,
+          0.06
          ],
          "blue_hit_rate": [
           0.065,
@@ -1676,8 +1676,8 @@ window.SITE_DATA = {
         4.355,
         0.0869
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 53,
+       "blue_hits_total": 48,
+       "any_prize_total": 52,
        "avg_distinct_reds": 22,
        "share_distinct_eq_20": 0.0,
        "paired_vs_v2": {
@@ -1685,8 +1685,8 @@ window.SITE_DATA = {
         "per_strategy": {
          "A": {
           "red_hits_diff_mean_se": [
-           -0.09,
-           0.0742
+           -0.095,
+           0.074
           ],
           "any_prize_diff_mean_se": [
            -0.005,
@@ -1725,10 +1725,10 @@ window.SITE_DATA = {
          }
         },
         "total_red_hits_diff_mean_se": [
-         -0.11,
-         0.0784
+         -0.115,
+         0.0782
         ],
-        "total_red_hits_diff_z": -1.403
+        "total_red_hits_diff_z": -1.471
        }
       },
       "VC30": {
@@ -1737,8 +1737,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.11,
-          0.0655
+          1.12,
+          0.0654
          ],
          "blue_hit_rate": [
           0.05,
@@ -1751,8 +1751,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.08,
-          0.0593
+          1.075,
+          0.0591
          ],
          "blue_hit_rate": [
           0.06,
@@ -1765,22 +1765,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0596
+          1.195,
+          0.0599
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.075,
-          0.0632
+          1.08,
+          0.063
          ],
          "blue_hit_rate": [
           0.065,
@@ -1793,11 +1793,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.465,
-        0.1088
+        4.47,
+        0.1086
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 55,
+       "blue_hits_total": 48,
+       "any_prize_total": 54,
        "avg_distinct_reds": 20.32,
        "share_distinct_eq_20": 0.735,
        "paired_vs_v2": {
@@ -1857,8 +1857,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.11,
-          0.0655
+          1.12,
+          0.0654
          ],
          "blue_hit_rate": [
           0.05,
@@ -1871,8 +1871,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.08,
-          0.0593
+          1.075,
+          0.0591
          ],
          "blue_hit_rate": [
           0.06,
@@ -1885,22 +1885,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0596
+          1.195,
+          0.0599
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.075,
-          0.0632
+          1.08,
+          0.063
          ],
          "blue_hit_rate": [
           0.065,
@@ -1913,11 +1913,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.465,
-        0.1088
+        4.47,
+        0.1086
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 55,
+       "blue_hits_total": 48,
+       "any_prize_total": 54,
        "avg_distinct_reds": 20.32,
        "share_distinct_eq_20": 0.735,
        "paired_vs_v2": {
@@ -1977,8 +1977,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.11,
-          0.0655
+          1.12,
+          0.0654
          ],
          "blue_hit_rate": [
           0.05,
@@ -1991,8 +1991,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.08,
-          0.0593
+          1.075,
+          0.0591
          ],
          "blue_hit_rate": [
           0.06,
@@ -2005,22 +2005,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0596
+          1.195,
+          0.0599
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.075,
-          0.0632
+          1.08,
+          0.063
          ],
          "blue_hit_rate": [
           0.065,
@@ -2033,11 +2033,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.465,
-        0.1088
+        4.47,
+        0.1086
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 55,
+       "blue_hits_total": 48,
+       "any_prize_total": 54,
        "avg_distinct_reds": 20.32,
        "share_distinct_eq_20": 0.735,
        "paired_vs_v2": {
@@ -2097,8 +2097,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.11,
-          0.0655
+          1.12,
+          0.0654
          ],
          "blue_hit_rate": [
           0.05,
@@ -2111,8 +2111,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.08,
-          0.0593
+          1.075,
+          0.0591
          ],
          "blue_hit_rate": [
           0.06,
@@ -2125,22 +2125,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.2,
-          0.0596
+          1.195,
+          0.0599
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.075,
-          0.0632
+          1.08,
+          0.063
          ],
          "blue_hit_rate": [
           0.065,
@@ -2153,11 +2153,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.465,
-        0.1088
+        4.47,
+        0.1086
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 55,
+       "blue_hits_total": 48,
+       "any_prize_total": 54,
        "avg_distinct_reds": 20.32,
        "share_distinct_eq_20": 0.735,
        "paired_vs_v2": {
@@ -2217,8 +2217,8 @@ window.SITE_DATA = {
        "per_strategy": {
         "A": {
          "avg_red_hits": [
-          1.08,
-          0.0597
+          1.1,
+          0.0604
          ],
          "blue_hit_rate": [
           0.05,
@@ -2231,8 +2231,8 @@ window.SITE_DATA = {
         },
         "B": {
          "avg_red_hits": [
-          1.075,
-          0.0583
+          1.07,
+          0.0581
          ],
          "blue_hit_rate": [
           0.06,
@@ -2245,22 +2245,22 @@ window.SITE_DATA = {
         },
         "C": {
          "avg_red_hits": [
-          1.195,
-          0.0586
+          1.19,
+          0.0589
          ],
          "blue_hit_rate": [
-          0.07,
-          0.018
+          0.065,
+          0.0174
          ],
          "any_prize_rate": [
-          0.075,
-          0.0186
+          0.07,
+          0.018
          ]
         },
         "D": {
          "avg_red_hits": [
-          1.09,
-          0.0625
+          1.085,
+          0.0624
          ],
          "blue_hit_rate": [
           0.065,
@@ -2273,11 +2273,11 @@ window.SITE_DATA = {
         }
        },
        "avg_total_red_hits_per_draw": [
-        4.44,
-        0.1046
+        4.445,
+        0.1048
        ],
-       "blue_hits_total": 49,
-       "any_prize_total": 54,
+       "blue_hits_total": 48,
+       "any_prize_total": 53,
        "avg_distinct_reds": 20.35,
        "share_distinct_eq_20": 0.71,
        "paired_vs_v2": {
@@ -2285,8 +2285,8 @@ window.SITE_DATA = {
         "per_strategy": {
          "A": {
           "red_hits_diff_mean_se": [
-           -0.03,
-           0.0452
+           -0.02,
+           0.0458
           ],
           "any_prize_diff_mean_se": [
            0,
@@ -2315,8 +2315,8 @@ window.SITE_DATA = {
          },
          "D": {
           "red_hits_diff_mean_se": [
-           0.015,
-           0.0287
+           0.005,
+           0.0278
           ],
           "any_prize_diff_mean_se": [
            -0.005,
@@ -2335,9 +2335,9 @@ window.SITE_DATA = {
      "v2_repetition": {
       "pairs": 199,
       "same_set_as_prev": {
-       "A": 0.4121,
+       "A": 0.407,
        "B": 0.2462,
-       "C": 0.4221,
+       "C": 0.4171,
        "D": 0.5779
       }
      },
@@ -2356,11 +2356,11 @@ window.SITE_DATA = {
       },
       "per_variant_verdicts": {
        "V22": {
-        "z": -1.403,
+        "z": -1.471,
         "n_variants": 7,
         "required_z": 2.69,
-        "p_value": 0.16061683894468093,
-        "adjusted_p": 0.7064231760417846,
+        "p_value": 0.14129111687235718,
+        "adjusted_p": 0.6557121559415879,
         "passes_corrected_bar": false,
         "passes_naive_bar": false
        },
@@ -2410,22 +2410,22 @@ window.SITE_DATA = {
         "passes_naive_bar": false
        }
       },
-      "note": "N=7（現行 v2 + 6 個變體 V22/VC30/VB18/VD1/VBLUE/VDISP）；改善要算超出噪音，配對 z 必須 ≥ max(2, Bonferroni(7))=2.690109527158866。配對紅球總差：V22 -0.110±0.078（z -1.403）；VC30 +0.000±0.000（z +0.000）；VB18 +0.000±0.000（z +0.000）；VD1 +0.000±0.000（z +0.000）；VBLUE +0.000±0.000（z +0.000）；VDISP -0.025±0.060（z -0.415）。最佳變體原始 z +0.000，未超出噪音（已計多重測試修正）。"
+      "note": "N=7（現行 v2 + 6 個變體 V22/VC30/VB18/VD1/VBLUE/VDISP）；改善要算超出噪音，配對 z 必須 ≥ max(2, Bonferroni(7))=2.690109527158866。配對紅球總差：V22 -0.115±0.078（z -1.471）；VC30 +0.000±0.000（z +0.000）；VB18 +0.000±0.000（z +0.000）；VD1 +0.000±0.000（z +0.000）；VBLUE +0.000±0.000（z +0.000）；VDISP -0.025±0.060（z -0.415）。最佳變體原始 z +0.000，未超出噪音（已計多重測試修正）。"
      },
-     "interpretation": "v2 現行200期：每期四注紅球4.465（SE 0.1088，理論4.3636）、藍球合計49（理論50.0）、任意獎級合計55（理論53.7）、distinct平均20.32（=20佔74%）。六個變體均無超出噪音嘅改善（已計多重測試修正），唔包裝成優化。v2 相鄰期重複率屬已知性格，distinct 貼近下限20 屬預期，記錄供深檢視。"
+     "interpretation": "v2 現行200期：每期四注紅球4.47（SE 0.1086，理論4.3636）、藍球合計48（理論50.0）、任意獎級合計54（理論53.7）、distinct平均20.32（=20佔74%）。六個變體均無超出噪音嘅改善（已計多重測試修正），唔包裝成優化。v2 相鄰期重複率屬已知性格，distinct 貼近下限20 屬預期，記錄供深檢視。"
     }
    },
    "data_integrity": {
-    "draws": 3546,
-    "latest_issue": "2026149",
-    "red_chi_square_df32": 46.67,
+    "draws": 3547,
+    "latest_issue": "2026150",
+    "red_chi_square_df32": 46.82,
     "blue_chi_square_df15": 8.2,
     "sources_agree": true,
-    "note": "兩個第三方來源對期號/日期/號碼完全一致；官方 cwl.gov.cn 仍被网宿云封鎖，2026143/2026145/2026146/2026147/2026148/2026149 一二等獎注數/金額、銷量、獎池官方數字未核實（2026144 已官方核實，唔再試；本期六等獎為固定獎，計分唔受影響）；第三方數字已記錄於各自覆盤，唔冒充官方。玩法/獎級規則未見變化；派獎只適用單票≥¥20，紙上每注¥2唔合資格，計分按基本獎級。"
+    "note": "兩個第三方來源對期號/日期/號碼完全一致；官方 cwl.gov.cn 仍被网宿云封鎖，2026143/2026145/2026146/2026147/2026148/2026149/2026150 一二等獎注數/金額、銷量、獎池官方數字未核實（2026144 已官方核實，唔再試；本期無獎級，計分唔受影響）；第三方數字已記錄於各自覆盤，唔冒充官方。玩法/獎級規則未見變化；派獎只適用單票≥¥20，紙上每注¥2唔合資格，計分按基本獎級。"
    },
    "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
   },
-  "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20（貼下限，v2 已知性格）；B 精確邊際+2.955、C +2.636）；v2 累計紅球19對理論17.4544（z +0.445），總累計32對30.5452（z +0.317），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
+  "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20（貼下限，v2 已知性格）；B 精確邊際+3.358、C +2.303）；v2 累計紅球23對理論21.818（z +0.305），總累計36對34.9088（z +0.222），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
   "direction_change": "none"
  },
  "reviews": [
@@ -2735,6 +2735,18 @@ window.SITE_DATA = {
      "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
     ],
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26150 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
    }
@@ -4847,6 +4859,18 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26150 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -6506,6 +6530,18 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26150 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -8142,6 +8178,18 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26150 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -9765,6 +9813,18 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26150 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -11373,6 +11433,1627 @@ window.SITE_DATA = {
     "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
    },
    "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20（貼下限，v2 已知性格）；B 精確邊際+2.955、C +2.636）；v2 累計紅球19對理論17.4544（z +0.445），總累計32對30.5452（z +0.317），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
+   "direction_change": "none",
+   "official_recheck_2026_12_29": {
+    "checked_at": "2026-12-29T21:42:00+08:00",
+    "official_status": "blocked_waf",
+    "official_block_text": "网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...",
+    "official_entries_tried": [
+     "https://www.cwl.gov.cn/",
+     "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
+    ],
+    "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，26151 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
+   }
+  },
+  {
+   "issue": "26150",
+   "issue_full": "2026150",
+   "draw_date": "2026-12-29",
+   "reviewed_at": "2026-12-29T21:52:00+08:00",
+   "framework_version": "ssq-v2",
+   "winning_reds": [
+    5,
+    7,
+    15,
+    18,
+    27,
+    32
+   ],
+   "winning_blue": 3,
+   "sources": [
+    {
+     "name": "500.com datachart",
+     "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+     "reds": [
+      5,
+      7,
+      15,
+      18,
+      27,
+      32
+     ],
+     "blue": 3,
+     "date": "2026-12-29",
+     "prize_fields": "獎池/一二等獎注數金額/總投注額均為0（21:40 HKT 查核時未更新）"
+    },
+    {
+     "name": "一定牛 ydniu.com",
+     "url": "https://www.ydniu.com/open/ssqsjh-500.html",
+     "issue": "2026150",
+     "reds": [
+      5,
+      7,
+      15,
+      18,
+      27,
+      32
+     ],
+     "blue": 3,
+     "date": "2026-12-29",
+     "prize_fields": "只更新開獎號碼，未顯示一二等獎注數/金額、銷量、獎池"
+    },
+    {
+     "name": "中國福利彩票 cwl.gov.cn（官方，優先）",
+     "url": "https://www.cwl.gov.cn/",
+     "status": "被网宿云安全平台封鎖（首頁同 https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/ 均只顯示「网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...」，等候、重載、更換瀏覽環境後仍同一封鎖頁），未能取得官方公告對照；待封鎖解除後覆核"
+    }
+   ],
+   "sources_agree": true,
+   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、一定牛）至21:42 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/未顯示，屬未更新而非實際為零）；本期四組無獎級，不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148/2026149 官方補核同樣仍封鎖，下期覆盤再試。",
+   "results": {
+    "A": {
+     "reds": [
+      7,
+      8,
+      14,
+      17,
+      27,
+      30
+     ],
+     "blue": 11,
+     "matched_reds": [
+      7,
+      27
+     ],
+     "red_hits": 2,
+     "blue_hit": false,
+     "prize": null,
+     "fixed_prize_cny": 0,
+     "floating_prize_cny": null
+    },
+    "B": {
+     "reds": [
+      8,
+      12,
+      16,
+      18,
+      20,
+      26
+     ],
+     "blue": 7,
+     "matched_reds": [
+      18
+     ],
+     "red_hits": 1,
+     "blue_hit": false,
+     "prize": null,
+     "fixed_prize_cny": 0,
+     "floating_prize_cny": null
+    },
+    "C": {
+     "reds": [
+      2,
+      4,
+      10,
+      13,
+      22,
+      30
+     ],
+     "blue": 12,
+     "matched_reds": [],
+     "red_hits": 0,
+     "blue_hit": false,
+     "prize": null,
+     "fixed_prize_cny": 0,
+     "floating_prize_cny": null
+    },
+    "D": {
+     "reds": [
+      1,
+      22,
+      27,
+      29,
+      31,
+      33
+     ],
+     "blue": 1,
+     "matched_reds": [
+      27
+     ],
+     "red_hits": 1,
+     "blue_hit": false,
+     "prize": null,
+     "fixed_prize_cny": 0,
+     "floating_prize_cny": null
+    }
+   },
+   "cumulative": {
+    "issues_reviewed": 8,
+    "tickets": 32,
+    "total_red_hits": 36,
+    "blue_hits": 2,
+    "any_prize_tickets": 2
+   },
+   "theory_expectation": {
+    "total_red_hits_32_tickets": 34.9088,
+    "blue_hits_32_tickets": 2.0,
+    "any_prize_32_tickets": 2.1472,
+    "total_red_hits_4_tickets": 4.3636,
+    "blue_hits_4_tickets": 0.25,
+    "any_prize_4_tickets": 0.2684
+   },
+   "reproducibility": {
+    "method": "deterministic-rerun (v2, no seed)",
+    "identical": true,
+    "matches_issued_26150": true,
+    "gen_seconds": [
+     2.7,
+     0.4
+    ],
+    "optimality": {
+     "total_scaled_exact": 147795702,
+     "optimal_red_total_scaled": 116849760,
+     "blue_total_scaled": 30945942,
+     "match": true,
+     "candidate_counts": {
+      "A": 148748,
+      "B": 40076,
+      "C": 14015,
+      "D": 282673
+     },
+     "cross_set_cost_scaled": 480,
+     "search_nodes": 9,
+     "detail": "總分等於分支定界證明嘅全球最高（total_scaled_exact = optimal_red_total_scaled + blue_total_scaled），同分字典序由phase2保證，每組strategy_pass通過"
+    }
+   },
+   "definition_checks": {
+    "A": {
+     "pass": true,
+     "metrics": {
+      "sum": 103,
+      "odd": 3,
+      "zones": [
+       2,
+       2,
+       2
+      ],
+      "span": 23,
+      "max_run": 2,
+      "consecutive_pairs": 1,
+      "avg_red_omission": 4.167,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 9.167,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 3,
+      "blue_omission": 17,
+      "blue_last50": 5,
+      "popularity_score": 4,
+      "reds_ge_27": 2,
+      "reds_gt_31": 0
+     }
+    },
+    "B": {
+     "pass": true,
+     "metrics": {
+      "sum": 100,
+      "odd": 0,
+      "zones": [
+       1,
+       4,
+       1
+      ],
+      "span": 18,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 10,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 6,
+      "avg_red_last50": 6.667,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 0,
+      "blue_omission": 51,
+      "blue_last50": 0,
+      "popularity_score": 3,
+      "reds_ge_27": 0,
+      "reds_gt_31": 0
+     }
+    },
+    "C": {
+     "pass": true,
+     "metrics": {
+      "sum": 81,
+      "odd": 1,
+      "zones": [
+       3,
+       2,
+       1
+      ],
+      "span": 28,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 1.667,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 0,
+      "avg_red_last50": 13.667,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 6,
+      "blue_omission": 0,
+      "blue_last50": 8,
+      "popularity_score": 1,
+      "reds_ge_27": 1,
+      "reds_gt_31": 0
+     }
+    },
+    "D": {
+     "pass": true,
+     "metrics": {
+      "sum": 143,
+      "odd": 5,
+      "zones": [
+       1,
+       1,
+       4
+      ],
+      "span": 32,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 2.333,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 9.5,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 2,
+      "blue_omission": 8,
+      "blue_last50": 1,
+      "popularity_score": 0,
+      "reds_ge_27": 4,
+      "reds_gt_31": 1
+     }
+    }
+   },
+   "sets_detail": {
+    "A": {
+     "score": 0.3753,
+     "red_rank": 1,
+     "candidate_count": 148748,
+     "strategy_alone_top": {
+      "reds": [
+       7,
+       8,
+       14,
+       17,
+       27,
+       30
+      ],
+      "blue": 11,
+      "score": 0.3753
+     },
+     "cross_set_cost": 0.0,
+     "metrics": {
+      "sum": 103,
+      "odd": 3,
+      "zones": [
+       2,
+       2,
+       2
+      ],
+      "span": 23,
+      "max_run": 2,
+      "consecutive_pairs": 1,
+      "avg_red_omission": 4.167,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 9.167,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 3,
+      "blue_omission": 17,
+      "blue_last50": 5,
+      "popularity_score": 4,
+      "reds_ge_27": 2,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 17.188,
+     "blue_omission_p75": 25
+    },
+    "B": {
+     "score": 32.6397,
+     "red_rank": 1,
+     "candidate_count": 40076,
+     "strategy_alone_top": {
+      "reds": [
+       8,
+       12,
+       16,
+       18,
+       20,
+       26
+      ],
+      "blue": 7,
+      "score": 32.6397
+     },
+     "cross_set_cost": 0.0,
+     "metrics": {
+      "sum": 100,
+      "odd": 0,
+      "zones": [
+       1,
+       4,
+       1
+      ],
+      "span": 18,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 10,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 6,
+      "avg_red_last50": 6.667,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 0,
+      "blue_omission": 51,
+      "blue_last50": 0,
+      "popularity_score": 3,
+      "reds_ge_27": 0,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 17.188,
+     "blue_omission_p75": 25
+    },
+    "C": {
+     "score": 47.795,
+     "red_rank": 1,
+     "candidate_count": 14015,
+     "strategy_alone_top": {
+      "reds": [
+       2,
+       4,
+       10,
+       13,
+       22,
+       30
+      ],
+      "blue": 12,
+      "score": 47.795
+     },
+     "cross_set_cost": 0.0,
+     "metrics": {
+      "sum": 81,
+      "odd": 1,
+      "zones": [
+       3,
+       2,
+       1
+      ],
+      "span": 28,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 1.667,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 0,
+      "avg_red_last50": 13.667,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 6,
+      "blue_omission": 0,
+      "blue_last50": 8,
+      "popularity_score": 1,
+      "reds_ge_27": 1,
+      "reds_gt_31": 0
+     },
+     "blue_avg_omission": 17.188,
+     "blue_omission_p75": 25
+    },
+    "D": {
+     "score": 6.0224,
+     "red_rank": 2,
+     "candidate_count": 282673,
+     "strategy_alone_top": {
+      "reds": [
+       1,
+       14,
+       27,
+       29,
+       31,
+       33
+      ],
+      "blue": 1,
+      "score": 6.0227
+     },
+     "cross_set_cost": 0.0003,
+     "metrics": {
+      "sum": 143,
+      "odd": 5,
+      "zones": [
+       1,
+       1,
+       4
+      ],
+      "span": 32,
+      "max_run": 1,
+      "consecutive_pairs": 0,
+      "avg_red_omission": 2.333,
+      "overall_avg_red_omission": 4.152,
+      "red_omission_top8_count": 1,
+      "avg_red_last50": 9.5,
+      "overall_avg_red_last50": 9.091,
+      "red_last50_top10_count": 2,
+      "blue_omission": 8,
+      "blue_last50": 1,
+      "popularity_score": 0,
+      "reds_ge_27": 4,
+      "reds_gt_31": 1
+     },
+     "blue_avg_omission": 17.188,
+     "blue_omission_p75": 25
+    }
+   },
+   "structural_inspection": {
+    "definition_compliance": {
+     "A": "通過：奇數3（=3）、和值103（85–120，距最近邊界17）、三區2/2/2、跨度23（≥18，+5）、連號對1（≤1）、藍球11遺漏17（≤21.188，餘量4.188）",
+     "B": "通過：平均遺漏10（門檻6.642，精確邊際+3.358）、遺漏Top8有6個（≥2）、三區1/4/1、無三連、藍球07遺漏51（≥第75百分位25）",
+     "C": "通過：平均近50 13.667（門檻11.364，精確邊際+2.303）、近50 Top10有6個（≥2）、三區3/2/1、無三連、藍球12近50有8次（≥4）",
+     "D": "通過：熱門度0（≤2，餘量2）、連號對0（≤1）、≥27紅球4個、>31紅球1個、藍球01非熱門且非上期藍球12",
+     "cross_set": "通過：distinct紅球20（下限20）、distinct藍球4、最大兩兩重疊1（≤1）",
+     "optimality": "通過：重跑 make_sets_scored 兩次逐字相同並同已發出號碼一致；總分86.8324等於分支定界證明嘅全球最高（total_scaled_exact 147,795,702 = 紅球最優116,849,760 + 藍球最優30,945,942），同分字典序正確，每組 strategy_pass 通過，唔屬實現錯誤",
+     "exact_margins": {
+      "B_sum_omission": 60,
+      "total_omission": 137,
+      "B_margin_exact": 3.3575757575757574,
+      "B_margin_3dp": 3.358,
+      "C_sum_last50": 82,
+      "total_last50": 300,
+      "C_margin_exact": 2.303030303030303,
+      "C_margin_3dp": 2.303,
+      "blue_avg_omission": 17.188,
+      "blue_omission_p75": 25
+     }
+    },
+    "cumulative_vs_theory": {
+     "by_version": {
+      "ssq-v1": {
+       "per_strategy": {
+        "A": {
+         "tickets": 3,
+         "red_hits": 1,
+         "theory_red_hits": 3.2727,
+         "se_total_red": 1.5031,
+         "z_red": -1.512,
+         "blue_hits": 0,
+         "theory_blue": 0.1875,
+         "se_blue": 0.4193,
+         "z_blue": -0.447,
+         "any_prize": 0,
+         "theory_any_prize": 0.2013,
+         "se_any_prize": 0.4334,
+         "z_any_prize": -0.465
+        },
+        "B": {
+         "tickets": 3,
+         "red_hits": 4,
+         "theory_red_hits": 3.2727,
+         "se_total_red": 1.5031,
+         "z_red": 0.484,
+         "blue_hits": 0,
+         "theory_blue": 0.1875,
+         "se_blue": 0.4193,
+         "z_blue": -0.447,
+         "any_prize": 0,
+         "theory_any_prize": 0.2013,
+         "se_any_prize": 0.4334,
+         "z_any_prize": -0.465
+        },
+        "C": {
+         "tickets": 3,
+         "red_hits": 4,
+         "theory_red_hits": 3.2727,
+         "se_total_red": 1.5031,
+         "z_red": 0.484,
+         "blue_hits": 0,
+         "theory_blue": 0.1875,
+         "se_blue": 0.4193,
+         "z_blue": -0.447,
+         "any_prize": 0,
+         "theory_any_prize": 0.2013,
+         "se_any_prize": 0.4334,
+         "z_any_prize": -0.465
+        },
+        "D": {
+         "tickets": 3,
+         "red_hits": 4,
+         "theory_red_hits": 3.2727,
+         "se_total_red": 1.5031,
+         "z_red": 0.484,
+         "blue_hits": 0,
+         "theory_blue": 0.1875,
+         "se_blue": 0.4193,
+         "z_blue": -0.447,
+         "any_prize": 0,
+         "theory_any_prize": 0.2013,
+         "se_any_prize": 0.4334,
+         "z_any_prize": -0.465
+        }
+       },
+       "total": {
+        "tickets": 12,
+        "red_hits": 13,
+        "theory_red_hits": 13.0908,
+        "se_red_total": 3.0061,
+        "z_red": -0.03,
+        "blue_hits": 0,
+        "theory_blue": 0.75,
+        "se_blue": 0.8385,
+        "z_blue": -0.894,
+        "any_prize": 0,
+        "theory_any_prize": 0.8052,
+        "se_any_prize": 0.8667,
+        "z_any_prize": -0.929
+       }
+      },
+      "ssq-v2": {
+       "per_strategy": {
+        "A": {
+         "tickets": 5,
+         "red_hits": 3,
+         "theory_red_hits": 5.4545,
+         "se_total_red": 1.9405,
+         "z_red": -1.265,
+         "blue_hits": 0,
+         "theory_blue": 0.3125,
+         "se_blue": 0.5413,
+         "z_blue": -0.577,
+         "any_prize": 0,
+         "theory_any_prize": 0.3355,
+         "se_any_prize": 0.5595,
+         "z_any_prize": -0.6
+        },
+        "B": {
+         "tickets": 5,
+         "red_hits": 9,
+         "theory_red_hits": 5.4545,
+         "se_total_red": 1.9405,
+         "z_red": 1.827,
+         "blue_hits": 0,
+         "theory_blue": 0.3125,
+         "se_blue": 0.5413,
+         "z_blue": -0.577,
+         "any_prize": 0,
+         "theory_any_prize": 0.3355,
+         "se_any_prize": 0.5595,
+         "z_any_prize": -0.6
+        },
+        "C": {
+         "tickets": 5,
+         "red_hits": 5,
+         "theory_red_hits": 5.4545,
+         "se_total_red": 1.9405,
+         "z_red": -0.234,
+         "blue_hits": 2,
+         "theory_blue": 0.3125,
+         "se_blue": 0.5413,
+         "z_blue": 3.118,
+         "any_prize": 2,
+         "theory_any_prize": 0.3355,
+         "se_any_prize": 0.5595,
+         "z_any_prize": 2.975
+        },
+        "D": {
+         "tickets": 5,
+         "red_hits": 6,
+         "theory_red_hits": 5.4545,
+         "se_total_red": 1.9405,
+         "z_red": 0.281,
+         "blue_hits": 0,
+         "theory_blue": 0.3125,
+         "se_blue": 0.5413,
+         "z_blue": -0.577,
+         "any_prize": 0,
+         "theory_any_prize": 0.3355,
+         "se_any_prize": 0.5595,
+         "z_any_prize": -0.6
+        }
+       },
+       "total": {
+        "tickets": 20,
+        "red_hits": 23,
+        "theory_red_hits": 21.818,
+        "se_red_total": 3.8809,
+        "z_red": 0.305,
+        "blue_hits": 2,
+        "theory_blue": 1.25,
+        "se_blue": 1.0825,
+        "z_blue": 0.693,
+        "any_prize": 2,
+        "theory_any_prize": 1.342,
+        "se_any_prize": 1.1189,
+        "z_any_prize": 0.588
+       }
+      },
+      "total": {
+       "per_strategy": {
+        "A": {
+         "tickets": 8,
+         "red_hits": 4,
+         "theory_red_hits": 8.7272,
+         "se_total_red": 2.4545,
+         "z_red": -1.926,
+         "blue_hits": 0,
+         "theory_blue": 0.5,
+         "se_blue": 0.6847,
+         "z_blue": -0.73,
+         "any_prize": 0,
+         "theory_any_prize": 0.5368,
+         "se_any_prize": 0.7077,
+         "z_any_prize": -0.759
+        },
+        "B": {
+         "tickets": 8,
+         "red_hits": 13,
+         "theory_red_hits": 8.7272,
+         "se_total_red": 2.4545,
+         "z_red": 1.741,
+         "blue_hits": 0,
+         "theory_blue": 0.5,
+         "se_blue": 0.6847,
+         "z_blue": -0.73,
+         "any_prize": 0,
+         "theory_any_prize": 0.5368,
+         "se_any_prize": 0.7077,
+         "z_any_prize": -0.759
+        },
+        "C": {
+         "tickets": 8,
+         "red_hits": 9,
+         "theory_red_hits": 8.7272,
+         "se_total_red": 2.4545,
+         "z_red": 0.111,
+         "blue_hits": 2,
+         "theory_blue": 0.5,
+         "se_blue": 0.6847,
+         "z_blue": 2.191,
+         "any_prize": 2,
+         "theory_any_prize": 0.5368,
+         "se_any_prize": 0.7077,
+         "z_any_prize": 2.068
+        },
+        "D": {
+         "tickets": 8,
+         "red_hits": 10,
+         "theory_red_hits": 8.7272,
+         "se_total_red": 2.4545,
+         "z_red": 0.519,
+         "blue_hits": 0,
+         "theory_blue": 0.5,
+         "se_blue": 0.6847,
+         "z_blue": -0.73,
+         "any_prize": 0,
+         "theory_any_prize": 0.5368,
+         "se_any_prize": 0.7077,
+         "z_any_prize": -0.759
+        }
+       },
+       "total": {
+        "tickets": 32,
+        "red_hits": 36,
+        "theory_red_hits": 34.9088,
+        "se_red_total": 4.909,
+        "z_red": 0.222,
+        "blue_hits": 2,
+        "theory_blue": 2.0,
+        "se_blue": 1.3693,
+        "z_blue": 0.0,
+        "any_prize": 2,
+        "theory_any_prize": 2.1472,
+        "se_any_prize": 1.4153,
+        "z_any_prize": -0.104
+       }
+      }
+     },
+     "method_note": "紅球標準誤以單注超幾何標準差0.8678按獨立近似合成；四組同場開獎且兩兩重疊≤1，注間相關性令實際標準誤略有偏差。v2 只有5期（20注），逐組 z 只作噪音範圍參考，單期唔觸發改方向",
+     "interpretation": "本期四注紅球4對理論4.3636、藍球0對0.25、任意獎級0對0.2684。v1 累計（3期12注）：紅球13對13.0908、藍球0對0.75、任意獎級0對0.8052。v2 累計（5期20注）：紅球23對21.818（z +0.305）、藍球2對1.25（z +0.693）、任意獎級2對1.342（z +0.588）。總累計（v1+v2，8期32注）：紅球36對34.9088（z +0.222）、藍球2對2.0（z +0.0）、任意獎級2對2.1472（z -0.104），全部喺噪音範圍，無持續偏離證據。逐組小樣本 z（例如 C 藍球）只作噪音參考，唔觸發改方向。"
+    },
+    "variant_backtests": {
+     "window_200_v2": {
+      "from_issue": "2025102",
+      "to_issue": "2026150",
+      "draws": 200,
+      "method": "expanding window; ssq-v2 scored generation (phase-1 proven optimum example; lex phase skipped for backtest speed); variants share one prepare per target",
+      "results": {
+       "v2": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.12,
+           0.0654
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.075,
+           0.0591
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0599
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.08,
+           0.063
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.08,
+           0.0192
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.47,
+         0.1086
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 54,
+        "avg_distinct_reds": 20.32,
+        "share_distinct_eq_20": 0.735
+       },
+       "V22": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.025,
+           0.0622
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.05,
+           0.0154
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.07,
+           0.0594
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0595
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.065,
+           0.06
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.075,
+           0.0186
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.355,
+         0.0869
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 52,
+        "avg_distinct_reds": 22,
+        "share_distinct_eq_20": 0.0,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            -0.095,
+            0.074
+           ],
+           "any_prize_diff_mean_se": [
+            -0.005,
+            0.005
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            -0.005,
+            0.0087
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.01
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            -0.015,
+            0.0278
+           ],
+           "any_prize_diff_mean_se": [
+            -0.005,
+            0.005
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          -0.115,
+          0.0782
+         ],
+         "total_red_hits_diff_z": -1.471
+        }
+       },
+       "VC30": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.12,
+           0.0654
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.075,
+           0.0591
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0599
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.08,
+           0.063
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.08,
+           0.0192
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.47,
+         0.1086
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 54,
+        "avg_distinct_reds": 20.32,
+        "share_distinct_eq_20": 0.735,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          0,
+          0.0
+         ],
+         "total_red_hits_diff_z": null
+        }
+       },
+       "VB18": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.12,
+           0.0654
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.075,
+           0.0591
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0599
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.08,
+           0.063
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.08,
+           0.0192
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.47,
+         0.1086
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 54,
+        "avg_distinct_reds": 20.32,
+        "share_distinct_eq_20": 0.735,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          0,
+          0.0
+         ],
+         "total_red_hits_diff_z": null
+        }
+       },
+       "VD1": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.12,
+           0.0654
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.075,
+           0.0591
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0599
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.08,
+           0.063
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.08,
+           0.0192
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.47,
+         0.1086
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 54,
+        "avg_distinct_reds": 20.32,
+        "share_distinct_eq_20": 0.735,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          0,
+          0.0
+         ],
+         "total_red_hits_diff_z": null
+        }
+       },
+       "VBLUE": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.12,
+           0.0654
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.075,
+           0.0591
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.195,
+           0.0599
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.08,
+           0.063
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.08,
+           0.0192
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.47,
+         0.1086
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 54,
+        "avg_distinct_reds": 20.32,
+        "share_distinct_eq_20": 0.735,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            0,
+            0.0
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          0,
+          0.0
+         ],
+         "total_red_hits_diff_z": null
+        }
+       },
+       "VDISP": {
+        "n_draws": 200,
+        "failures": 0,
+        "per_strategy": {
+         "A": {
+          "avg_red_hits": [
+           1.1,
+           0.0604
+          ],
+          "blue_hit_rate": [
+           0.05,
+           0.0154
+          ],
+          "any_prize_rate": [
+           0.055,
+           0.0161
+          ]
+         },
+         "B": {
+          "avg_red_hits": [
+           1.07,
+           0.0581
+          ],
+          "blue_hit_rate": [
+           0.06,
+           0.0168
+          ],
+          "any_prize_rate": [
+           0.065,
+           0.0174
+          ]
+         },
+         "C": {
+          "avg_red_hits": [
+           1.19,
+           0.0589
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.07,
+           0.018
+          ]
+         },
+         "D": {
+          "avg_red_hits": [
+           1.085,
+           0.0624
+          ],
+          "blue_hit_rate": [
+           0.065,
+           0.0174
+          ],
+          "any_prize_rate": [
+           0.075,
+           0.0186
+          ]
+         }
+        },
+        "avg_total_red_hits_per_draw": [
+         4.445,
+         0.1048
+        ],
+        "blue_hits_total": 48,
+        "any_prize_total": 53,
+        "avg_distinct_reds": 20.35,
+        "share_distinct_eq_20": 0.71,
+        "paired_vs_v2": {
+         "n_pairs": 200,
+         "per_strategy": {
+          "A": {
+           "red_hits_diff_mean_se": [
+            -0.02,
+            0.0458
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "B": {
+           "red_hits_diff_mean_se": [
+            -0.005,
+            0.0194
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "C": {
+           "red_hits_diff_mean_se": [
+            -0.005,
+            0.0229
+           ],
+           "any_prize_diff_mean_se": [
+            0,
+            0.0
+           ]
+          },
+          "D": {
+           "red_hits_diff_mean_se": [
+            0.005,
+            0.0278
+           ],
+           "any_prize_diff_mean_se": [
+            -0.005,
+            0.005
+           ]
+          }
+         },
+         "total_red_hits_diff_mean_se": [
+          -0.025,
+          0.0602
+         ],
+         "total_red_hits_diff_z": -0.415
+        }
+       }
+      },
+      "v2_repetition": {
+       "pairs": 199,
+       "same_set_as_prev": {
+        "A": 0.407,
+        "B": 0.2462,
+        "C": 0.4171,
+        "D": 0.5779
+       }
+      },
+      "multiple_testing": {
+       "n_variants": 7,
+       "required_z": 2.690109527158866,
+       "best_variant_z": 0,
+       "best_verdict": {
+        "z": 0.0,
+        "n_variants": 7,
+        "required_z": 2.69,
+        "p_value": 1.0,
+        "adjusted_p": 1.0,
+        "passes_corrected_bar": false,
+        "passes_naive_bar": false
+       },
+       "per_variant_verdicts": {
+        "V22": {
+         "z": -1.471,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 0.14129111687235718,
+         "adjusted_p": 0.6557121559415879,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        },
+        "VC30": {
+         "z": 0.0,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 1.0,
+         "adjusted_p": 1.0,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        },
+        "VB18": {
+         "z": 0.0,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 1.0,
+         "adjusted_p": 1.0,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        },
+        "VD1": {
+         "z": 0.0,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 1.0,
+         "adjusted_p": 1.0,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        },
+        "VBLUE": {
+         "z": 0.0,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 1.0,
+         "adjusted_p": 1.0,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        },
+        "VDISP": {
+         "z": -0.415,
+         "n_variants": 7,
+         "required_z": 2.69,
+         "p_value": 0.6781419031236624,
+         "adjusted_p": 0.9996421911542247,
+         "passes_corrected_bar": false,
+         "passes_naive_bar": false
+        }
+       },
+       "note": "N=7（現行 v2 + 6 個變體 V22/VC30/VB18/VD1/VBLUE/VDISP）；改善要算超出噪音，配對 z 必須 ≥ max(2, Bonferroni(7))=2.690109527158866。配對紅球總差：V22 -0.115±0.078（z -1.471）；VC30 +0.000±0.000（z +0.000）；VB18 +0.000±0.000（z +0.000）；VD1 +0.000±0.000（z +0.000）；VBLUE +0.000±0.000（z +0.000）；VDISP -0.025±0.060（z -0.415）。最佳變體原始 z +0.000，未超出噪音（已計多重測試修正）。"
+      },
+      "interpretation": "v2 現行200期：每期四注紅球4.47（SE 0.1086，理論4.3636）、藍球合計48（理論50.0）、任意獎級合計54（理論53.7）、distinct平均20.32（=20佔74%）。六個變體均無超出噪音嘅改善（已計多重測試修正），唔包裝成優化。v2 相鄰期重複率屬已知性格，distinct 貼近下限20 屬預期，記錄供深檢視。"
+     }
+    },
+    "data_integrity": {
+     "draws": 3547,
+     "latest_issue": "2026150",
+     "red_chi_square_df32": 46.82,
+     "blue_chi_square_df15": 8.2,
+     "sources_agree": true,
+     "note": "兩個第三方來源對期號/日期/號碼完全一致；官方 cwl.gov.cn 仍被网宿云封鎖，2026143/2026145/2026146/2026147/2026148/2026149/2026150 一二等獎注數/金額、銷量、獎池官方數字未核實（2026144 已官方核實，唔再試；本期無獎級，計分唔受影響）；第三方數字已記錄於各自覆盤，唔冒充官方。玩法/獎級規則未見變化；派獎只適用單票≥¥20，紙上每注¥2唔合資格，計分按基本獎級。"
+    },
+    "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
+   },
+   "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 20（貼下限，v2 已知性格）；B 精確邊際+3.358、C +2.303）；v2 累計紅球23對理論21.818（z +0.305），總累計36對34.9088（z +0.222），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
    "direction_change": "none"
   }
  ],
@@ -11553,238 +13234,238 @@ window.SITE_DATA = {
   }
  },
  "stats": {
-  "draws": 3546,
-  "red_chi_square_df32": 46.67,
+  "draws": 3547,
+  "red_chi_square_df32": 46.82,
   "blue_chi_square_df15": 8.2,
   "reds": [
    {
     "n": 1,
     "count": 684,
-    "omission": 7,
+    "omission": 8,
     "last50": 7,
     "last100": 19
    },
    {
     "n": 2,
     "count": 670,
-    "omission": 0,
+    "omission": 1,
     "last50": 11,
     "last100": 18
    },
    {
     "n": 3,
     "count": 646,
-    "omission": 7,
-    "last50": 6,
+    "omission": 8,
+    "last50": 5,
     "last100": 12
    },
    {
     "n": 4,
     "count": 636,
-    "omission": 1,
-    "last50": 14,
+    "omission": 2,
+    "last50": 13,
     "last100": 25
    },
    {
     "n": 5,
-    "count": 635,
-    "omission": 7,
-    "last50": 9,
-    "last100": 20
+    "count": 636,
+    "omission": 0,
+    "last50": 10,
+    "last100": 21
    },
    {
     "n": 6,
     "count": 676,
-    "omission": 0,
+    "omission": 1,
     "last50": 9,
-    "last100": 18
+    "last100": 17
    },
    {
     "n": 7,
-    "count": 662,
-    "omission": 6,
-    "last50": 7,
-    "last100": 16
+    "count": 663,
+    "omission": 0,
+    "last50": 8,
+    "last100": 17
    },
    {
     "n": 8,
     "count": 653,
-    "omission": 10,
+    "omission": 11,
     "last50": 2,
     "last100": 12
    },
    {
     "n": 9,
     "count": 659,
-    "omission": 2,
-    "last50": 11,
-    "last100": 18
+    "omission": 3,
+    "last50": 10,
+    "last100": 17
    },
    {
     "n": 10,
     "count": 661,
-    "omission": 2,
+    "omission": 3,
     "last50": 14,
     "last100": 22
    },
    {
     "n": 11,
     "count": 619,
-    "omission": 3,
+    "omission": 4,
     "last50": 10,
     "last100": 18
    },
    {
     "n": 12,
     "count": 629,
-    "omission": 9,
+    "omission": 10,
     "last50": 6,
     "last100": 13
    },
    {
     "n": 13,
     "count": 649,
-    "omission": 1,
-    "last50": 14,
+    "omission": 2,
+    "last50": 13,
     "last100": 20
    },
    {
     "n": 14,
     "count": 699,
-    "omission": 4,
+    "omission": 5,
     "last50": 11,
     "last100": 24
    },
    {
     "n": 15,
-    "count": 622,
-    "omission": 3,
-    "last50": 8,
-    "last100": 17
+    "count": 623,
+    "omission": 0,
+    "last50": 9,
+    "last100": 18
    },
    {
     "n": 16,
     "count": 623,
-    "omission": 10,
+    "omission": 11,
     "last50": 7,
     "last100": 20
    },
    {
     "n": 17,
     "count": 678,
-    "omission": 0,
+    "omission": 1,
     "last50": 9,
     "last100": 14
    },
    {
     "n": 18,
-    "count": 672,
-    "omission": 9,
-    "last50": 6,
-    "last100": 16
+    "count": 673,
+    "omission": 0,
+    "last50": 7,
+    "last100": 17
    },
    {
     "n": 19,
     "count": 650,
-    "omission": 0,
+    "omission": 1,
     "last50": 10,
     "last100": 16
    },
    {
     "n": 20,
     "count": 661,
-    "omission": 8,
+    "omission": 9,
     "last50": 10,
     "last100": 14
    },
    {
     "n": 21,
     "count": 600,
-    "omission": 6,
+    "omission": 7,
     "last50": 8,
     "last100": 17
    },
    {
     "n": 22,
     "count": 691,
-    "omission": 1,
-    "last50": 14,
+    "omission": 2,
+    "last50": 13,
     "last100": 23
    },
    {
     "n": 23,
     "count": 606,
-    "omission": 1,
+    "omission": 2,
     "last50": 6,
     "last100": 13
    },
    {
     "n": 24,
     "count": 620,
-    "omission": 0,
+    "omission": 1,
     "last50": 9,
     "last100": 24
    },
    {
     "n": 25,
     "count": 629,
-    "omission": 3,
+    "omission": 4,
     "last50": 7,
-    "last100": 19
+    "last100": 18
    },
    {
     "n": 26,
     "count": 685,
-    "omission": 14,
+    "omission": 15,
     "last50": 9,
     "last100": 16
    },
    {
     "n": 27,
-    "count": 660,
+    "count": 661,
     "omission": 0,
-    "last50": 11,
+    "last50": 12,
     "last100": 20
    },
    {
     "n": 28,
     "count": 587,
-    "omission": 8,
+    "omission": 9,
     "last50": 6,
-    "last100": 17
+    "last100": 16
    },
    {
     "n": 29,
     "count": 603,
-    "omission": 1,
+    "omission": 2,
     "last50": 9,
     "last100": 20
    },
    {
     "n": 30,
     "count": 650,
-    "omission": 5,
+    "omission": 6,
     "last50": 15,
-    "last100": 29
+    "last100": 28
    },
    {
     "n": 31,
     "count": 608,
-    "omission": 3,
-    "last50": 9,
+    "omission": 4,
+    "last50": 8,
     "last100": 16
    },
    {
     "n": 32,
-    "count": 668,
-    "omission": 4,
-    "last50": 9,
-    "last100": 17
+    "count": 669,
+    "omission": 0,
+    "last50": 10,
+    "last100": 18
    },
    {
     "n": 33,
     "count": 585,
-    "omission": 2,
+    "omission": 3,
     "last50": 7,
     "last100": 17
    }
@@ -11793,112 +13474,112 @@ window.SITE_DATA = {
    {
     "n": 1,
     "count": 240,
-    "omission": 8,
+    "omission": 9,
     "last50": 1,
     "last100": 6
    },
    {
     "n": 2,
     "count": 212,
-    "omission": 9,
+    "omission": 10,
     "last50": 3,
     "last100": 9
    },
    {
     "n": 3,
-    "count": 221,
-    "omission": 10,
-    "last50": 4,
+    "count": 222,
+    "omission": 0,
+    "last50": 5,
     "last100": 8
    },
    {
     "n": 4,
     "count": 219,
-    "omission": 30,
-    "last50": 4,
+    "omission": 31,
+    "last50": 3,
     "last100": 10
    },
    {
     "n": 5,
     "count": 220,
-    "omission": 13,
+    "omission": 14,
     "last50": 3,
     "last100": 9
    },
    {
     "n": 6,
     "count": 219,
-    "omission": 40,
+    "omission": 41,
     "last50": 1,
     "last100": 2
    },
    {
     "n": 7,
     "count": 219,
-    "omission": 51,
+    "omission": 52,
     "last50": 0,
     "last100": 4
    },
    {
     "n": 8,
     "count": 208,
-    "omission": 5,
+    "omission": 6,
     "last50": 5,
     "last100": 8
    },
    {
     "n": 9,
     "count": 217,
-    "omission": 25,
+    "omission": 26,
     "last50": 3,
     "last100": 5
    },
    {
     "n": 10,
     "count": 207,
-    "omission": 4,
+    "omission": 5,
     "last50": 3,
     "last100": 4
    },
    {
     "n": 11,
     "count": 229,
-    "omission": 17,
+    "omission": 18,
     "last50": 5,
     "last100": 9
    },
    {
     "n": 12,
     "count": 232,
-    "omission": 0,
+    "omission": 1,
     "last50": 8,
     "last100": 9
    },
    {
     "n": 13,
     "count": 206,
-    "omission": 1,
+    "omission": 2,
     "last50": 2,
     "last100": 4
    },
    {
     "n": 14,
     "count": 221,
-    "omission": 3,
+    "omission": 4,
     "last50": 5,
     "last100": 5
    },
    {
     "n": 15,
     "count": 238,
-    "omission": 18,
+    "omission": 19,
     "last50": 2,
     "last100": 5
    },
    {
     "n": 16,
     "count": 238,
-    "omission": 41,
+    "omission": 42,
     "last50": 1,
     "last100": 3
    }
@@ -11930,7 +13611,7 @@ window.SITE_DATA = {
    ],
    [
     18,
-    672
+    673
    ],
    [
     2,
@@ -11974,69 +13655,69 @@ window.SITE_DATA = {
   "red_longest_omission": [
    [
     26,
-    14
+    15
    ],
    [
     8,
-    10
+    11
    ],
    [
     16,
-    10
+    11
    ],
    [
     12,
-    9
-   ],
-   [
-    18,
-    9
+    10
    ],
    [
     20,
-    8
+    9
    ],
    [
     28,
-    8
+    9
    ],
    [
     1,
-    7
+    8
+   ],
+   [
+    3,
+    8
    ]
   ],
   "blue_longest_omission": [
    [
     7,
-    51
+    52
    ],
    [
     16,
-    41
+    42
    ],
    [
     6,
-    40
+    41
    ],
    [
     4,
-    30
+    31
    ],
    [
     9,
-    25
+    26
    ],
    [
     15,
-    18
+    19
    ],
    [
     11,
-    17
+    18
    ],
    [
     5,
-    13
+    14
    ]
   ],
   "red_last50_top6": [
@@ -12045,58 +13726,58 @@ window.SITE_DATA = {
     15
    ],
    [
-    4,
-    14
-   ],
-   [
     10,
     14
    ],
    [
+    4,
+    13
+   ],
+   [
     13,
-    14
+    13
    ],
    [
     22,
-    14
+    13
    ],
    [
-    2,
-    11
+    27,
+    12
    ]
   ],
-  "sum_mean": 100.996,
+  "sum_mean": 100.997,
   "sum_median": 101,
   "sum_p10": 74,
   "sum_p90": 128,
-  "span_mean": 24.259,
-  "avg_red_omission": 4.152,
+  "span_mean": 24.26,
+  "avg_red_omission": 4.091,
   "avg_red_last50": 9.091,
-  "avg_blue_omission": 17.188,
-  "blue_omission_p75": 25,
+  "avg_blue_omission": 17.5,
+  "blue_omission_p75": 26,
   "omission_top8": [
    26,
    8,
    16,
    12,
-   18,
    20,
    28,
-   1
+   1,
+   3
   ],
   "last50_top10": [
    30,
-   4,
    10,
+   4,
    13,
    22,
-   2,
-   9,
-   14,
    27,
-   11
+   2,
+   14,
+   5,
+   9
   ],
-  "prev_blue": 12,
+  "prev_blue": 3,
   "distributions": {
    "sum": [
     {
@@ -12133,7 +13814,7 @@ window.SITE_DATA = {
     },
     {
      "range": "100-109",
-     "count": 654
+     "count": 655
     },
     {
      "range": "110-119",
@@ -12183,7 +13864,7 @@ window.SITE_DATA = {
     },
     {
      "range": "25-29",
-     "count": 1398
+     "count": 1399
     },
     {
      "range": "30-34",
@@ -12195,7 +13876,7 @@ window.SITE_DATA = {
     244,
     819,
     1254,
-    864,
+    865,
     285,
     45
    ],
@@ -12203,7 +13884,7 @@ window.SITE_DATA = {
     [
      218,
      912,
-     1279,
+     1280,
      856,
      245,
      33,
@@ -12212,7 +13893,7 @@ window.SITE_DATA = {
     [
      221,
      901,
-     1326,
+     1327,
      810,
      250,
      37,
@@ -12221,7 +13902,7 @@ window.SITE_DATA = {
     [
      273,
      935,
-     1310,
+     1311,
      788,
      219,
      20,
@@ -12317,6 +13998,19 @@ window.SITE_DATA = {
   ]
  },
  "latest_draws": [
+  {
+   "issue": "2026150",
+   "date": "2026-12-29",
+   "reds": [
+    5,
+    7,
+    15,
+    18,
+    27,
+    32
+   ],
+   "blue": 3
+  },
   {
    "issue": "2026149",
    "date": "2026-12-27",
@@ -12459,22 +14153,22 @@ window.SITE_DATA = {
     32
    ],
    "blue": 3
-  },
-  {
-   "issue": "2026138",
-   "date": "2026-12-01",
-   "reds": [
-    2,
-    14,
-    19,
-    21,
-    24,
-    27
-   ],
-   "blue": 10
   }
  ],
  "recent30": [
+  {
+   "issue": "2026150",
+   "date": "2026-12-29",
+   "reds": [
+    5,
+    7,
+    15,
+    18,
+    27,
+    32
+   ],
+   "blue": 3
+  },
   {
    "issue": "2026149",
    "date": "2026-12-27",
@@ -12851,19 +14545,6 @@ window.SITE_DATA = {
     30
    ],
    "blue": 2
-  },
-  {
-   "issue": "2026120",
-   "date": "2026-10-20",
-   "reds": [
-    13,
-    14,
-    16,
-    18,
-    20,
-    31
-   ],
-   "blue": 3
   }
  ],
  "governance": {
