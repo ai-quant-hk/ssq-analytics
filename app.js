@@ -23,6 +23,18 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function officialText(o) {
+    if (!o || typeof o !== "object") return String(o == null ? "" : o);
+    var parts = [];
+    if (o.status === "official_verified") parts.push("官方核實");
+    if (o.first_prize) parts.push("一等獎 " + o.first_prize.count + " 注 × ¥" + Number(o.first_prize.amount_cny).toLocaleString("en-US"));
+    if (o.second_prize) parts.push("二等獎 " + o.second_prize.count + " 注 × ¥" + Number(o.second_prize.amount_cny).toLocaleString("en-US"));
+    if (o.second_prize_special) parts.push("二等獎特別獎 " + o.second_prize_special.count + " 注 × ¥" + Number(o.second_prize_special.amount_cny).toLocaleString("en-US"));
+    if (o.source) parts.push("來源：" + o.source);
+    if (o.verified_at) parts.push("核實時間：" + o.verified_at);
+    if (o.note) parts.push(o.note);
+    return parts.join("；");
+  }
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function balls(reds, blue, matched) {
     var m = {};
@@ -242,7 +254,7 @@
     var src = (r.sources || []).map(function (s) { return esc(s.name || ""); }).filter(Boolean).join("、");
     var body = "<p>開獎號碼：</p>" + balls(r.winning_reds, r.winning_blue) + rows +
       (r.structural_conclusion ? "<h3>結構檢視</h3><p>" + wk(esc(r.structural_conclusion)) + "</p>" : "") +
-      (r.official_first_second_prize ? "<h3>官方獎級核實</h3><p>" + wk(esc(r.official_first_second_prize)) + "</p>" : "") +
+      (r.official_first_second_prize ? "<h3>獎級核實（來源同核實程度）</h3><p>" + wk(esc(typeof r.official_first_second_prize === "string" ? r.official_first_second_prize : officialText(r.official_first_second_prize))) + "</p>" : "") +
       "<p class='muted'>來源：" + wk(src) + " · 覆盤時間：" + wk(esc(r.reviewed_at || "")) + "</p>";
     if (ri === 0) {
       return '<div class="card"><h2>覆盤紀錄 — 第 ' + esc(r.issue || "") + " 期（" + wk(esc(r.draw_date || "")) + "）</h2>" + body + "</div>";

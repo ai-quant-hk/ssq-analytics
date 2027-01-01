@@ -1,7 +1,7 @@
 window.SITE_DATA = {
  "site_title": "雙色球量化分析系統",
  "site_subtitle": "SSQ Analytics",
- "updated_at": "2026-12-31 21:50 HKT",
+ "updated_at": "2027-01-01 10:19 HKT",
  "framework_version": "SSQ v2（26146 起）",
  "version_approval": {
   "approved_version": "ssq-v2",
@@ -874,7 +874,7 @@ window.SITE_DATA = {
    }
   ],
   "sources_agree": true,
-  "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、一定牛）至21:43 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/未顯示，屬未更新而非實際為零）；本期四組無獎級，不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148/2026149/2026150 官方補核同樣仍封鎖，下期覆盤再試。",
+  "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 11 注 × ¥6,372,475；二等獎 102 注 × ¥185,015；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥394,209,668；獎池 ¥1,385,355,022。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/31/678371.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
   "results": {
    "A": {
     "reds": [
@@ -2428,7 +2428,61 @@ window.SITE_DATA = {
    "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
   },
   "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 21；B 精確邊際+4.288、C +1.970）；v2 累計紅球27對理論26.1816（z +0.193），總累計40對39.2724（z +0.14），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
-  "direction_change": "none"
+  "direction_change": "none",
+  "prize_verification_2027_01_01": {
+   "verified_at": "2027-01-01T10:25:00+08:00",
+   "level": "已補齊（官方渠道＋多來源一致）",
+   "draw_date": "2026-12-31",
+   "reds": [
+    5,
+    15,
+    16,
+    17,
+    22,
+    31
+   ],
+   "blue": 8,
+   "sales_cny": 394209668,
+   "pool_cny": 1385355022,
+   "first_prize": {
+    "count": 11,
+    "amount_cny": 6372475
+   },
+   "second_prize": {
+    "count": 102,
+    "amount_cny": 185015
+   },
+   "second_prize_special": null,
+   "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/31/678371.shtml",
+   "official_announcement_direct_read": false,
+   "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+   "sources": [
+    {
+     "name": "杭州福彩官方開獎列表",
+     "url": "https://www.hzfucai.net/kjgg/ssq",
+     "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+    },
+    {
+     "name": "500.com datachart",
+     "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+     "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+    },
+    {
+     "name": "樂彩網 17500.cn",
+     "url": "https://www.17500.cn/kj/detail-ssq-202626151.html",
+     "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+    }
+   ],
+   "scoring_changed": false,
+   "cumulative_changed": false
+  },
+  "official_recheck_2027_01_01": {
+   "checked_at": "2027-01-01T10:25:00+08:00",
+   "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+   "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+   "scoring_changed": false,
+   "cumulative_changed": false
+  }
  },
  "reviews": [
   {
@@ -2500,7 +2554,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被阻擋，兩個獨立來源均顯示獎金核算中／稍后更新；本期四組無一、二等獎，不影響計分",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 7 注 × ¥8,309,356；二等獎 140 注 × ¥206,834；二等獎特別獎 93 注 × ¥215,053；銷量 ¥420,943,814；獎池 ¥1,264,834,671。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/13/676149.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -2761,6 +2815,63 @@ window.SITE_DATA = {
      "https://www.cwl.gov.cn/ygkj/wqkjgg/ssq/"
     ],
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-13",
+    "reds": [
+     7,
+     15,
+     17,
+     21,
+     27,
+     30
+    ],
+    "blue": 14,
+    "sales_cny": 420943814,
+    "pool_cny": 1264834671,
+    "first_prize": {
+     "count": 7,
+     "amount_cny": 8309356
+    },
+    "second_prize": {
+     "count": 140,
+     "amount_cny": 206834
+    },
+    "second_prize_special": {
+     "count": 93,
+     "amount_cny": 215053
+    },
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/13/676149.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626143.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
     "scoring_changed": false,
     "cumulative_changed": false
    }
@@ -3621,7 +3732,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實（官方）：2026-12-18 上午覆核，cwl.gov.cn 仍被网宿云安全平台封鎖（首頁、/ygkj/ssq/kjgg/、/ygkj/wqkjgg/、/ygkj/ssq/ydjzjmx/ 多入口，等候最長600秒、重載、更換瀏覽環境均返回同一封鎖頁「网宿云安全平台检测到您当前的访问行为存在异常，请稍后重试...」），未能取得 2026145 官方公告逐項核對。第三方來源現已公布並互相一致（待官方確認，唔作官方數字）：開獎號碼紅球04,09,10,14,22,32、藍球10，與 ledger 一致；新浪開獎新聞（12億大派奖第18期）報一等獎90注單注111萬餘元、二等獎467注單注4.7萬餘元（其中357注二等獎特別獎加獎5.6萬餘元，派獎後10.3萬餘元）、六等獎翻番獎625萬餘注、銷量4.02億餘元、獎池餘額12.83億餘元；彩經趨勢列一等90注×1,111,111元、二等467注×47,911元、銷量4.03億、獎池12.83億（其四/五等固定獎金額與基本獎級不符，唔採用）。本期四組最高3紅0藍，按基本獎級及新浪所述派獎結構（二等特別獎、六等翻番）均未達獎級，計分同累計不變；官方公告待封鎖解除後再核，26146 推介不變。",
+   "official_first_second_prize": "官方核實（2027-01-01 補核）：一等獎 90 注 × ¥1,111,111；二等獎 467 注 × ¥47,911；二等獎特別獎 357 注 × ¥56,022；銷量 ¥402,824,472；獎池 ¥1,283,325,030。來源：河北省福彩中心（燕趙福彩網）刊出嘅官方開獎公告圖逐項核對（https://www.hebfucai.cn/xwzx/zjlb/882454036512837.html），同杭州福彩官方開獎列表、500.com、樂彩網全部一致。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/17/676777.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -4897,6 +5008,68 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "官方核實",
+    "draw_date": "2026-12-17",
+    "reds": [
+     4,
+     9,
+     10,
+     14,
+     22,
+     32
+    ],
+    "blue": 10,
+    "sales_cny": 402824472,
+    "pool_cny": 1283325030,
+    "first_prize": {
+     "count": 90,
+     "amount_cny": 1111111
+    },
+    "second_prize": {
+     "count": 467,
+     "amount_cny": 47911
+    },
+    "second_prize_special": {
+     "count": 357,
+     "amount_cny": 56022
+    },
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/17/676777.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626145.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     },
+     {
+      "name": "河北省福彩中心燕趙福彩網官方公告圖",
+      "url": "https://www.hebfucai.cn/xwzx/zjlb/882454036512837.html",
+      "covers": "官方開獎公告全文逐項（銷量/各獎級/獎池）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -4969,7 +5142,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，三個獨立來源（500.com、新浪彩票、樂彩網）至21:44 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/暂无数据，屬未更新而非實際為零）；本期四組最高3紅0藍，無任何獎級，不影響計分。官方公布後再補核對。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 5 注 × ¥10,000,000；二等獎 123 注 × ¥280,519；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥409,698,840；獎池 ¥1,336,836,809。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/20/676996.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -6580,6 +6753,60 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-20",
+    "reds": [
+     2,
+     11,
+     13,
+     15,
+     25,
+     31
+    ],
+    "blue": 14,
+    "sales_cny": 409698840,
+    "pool_cny": 1336836809,
+    "first_prize": {
+     "count": 5,
+     "amount_cny": 10000000
+    },
+    "second_prize": {
+     "count": 123,
+     "amount_cny": 280519
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/20/676996.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626146.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -6636,7 +6863,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、樂彩網）至21:40 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0，屬未更新而非實際為零）；本期四組最高為C組1紅1藍六等獎（固定獎¥5，按基本獎級；派獎只適用單票≥¥20，紙上每注¥2唔合資格），不影響計分。官方公布後再補核對。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 10 注 × ¥6,977,421；二等獎 212 注 × ¥116,593；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥388,564,464；獎池 ¥1,341,215,901。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/22/677310.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -8240,6 +8467,60 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-22",
+    "reds": [
+     9,
+     10,
+     17,
+     19,
+     29,
+     33
+    ],
+    "blue": 12,
+    "sales_cny": 388564464,
+    "pool_cny": 1341215901,
+    "first_prize": {
+     "count": 10,
+     "amount_cny": 6977421
+    },
+    "second_prize": {
+     "count": 212,
+     "amount_cny": 116593
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/22/677310.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626147.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -8297,7 +8578,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、樂彩網）至21:46 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0，屬未更新而非實際為零）；本期四組最高為C組3紅0藍，未達任何獎級（派獎只適用單票≥¥20，紙上每注¥2唔合資格），不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147 官方補核同樣仍封鎖，下期覆盤再試。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 8 注 × ¥7,678,942；二等獎 114 注 × ¥234,994；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥393,009,186；獎池 ¥1,360,152,636。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/24/677624.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -9887,6 +10168,60 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-24",
+    "reds": [
+     4,
+     13,
+     19,
+     22,
+     23,
+     29
+    ],
+    "blue": 13,
+    "sales_cny": 393009186,
+    "pool_cny": 1360152636,
+    "first_prize": {
+     "count": 8,
+     "amount_cny": 7678942
+    },
+    "second_prize": {
+     "count": 114,
+     "amount_cny": 234994
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/24/677624.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626148.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -9944,7 +10279,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、樂彩網）至21:46 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0，屬未更新而非實際為零）；本期C組0紅1藍中六等獎（固定獎按引擎權威表，派獎只適用單票≥¥20，紙上每注¥2唔合資格，六等獎翻番獎唔計入），不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148 官方補核同樣仍封鎖，下期覆盤再試。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 10 注 × ¥7,543,526；二等獎 123 注 × ¥258,488；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥415,619,752；獎池 ¥1,380,099,608。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/27/677843.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -11519,6 +11854,60 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-27",
+    "reds": [
+     2,
+     6,
+     17,
+     19,
+     24,
+     27
+    ],
+    "blue": 12,
+    "sales_cny": 415619752,
+    "pool_cny": 1380099608,
+    "first_prize": {
+     "count": 10,
+     "amount_cny": 7543526
+    },
+    "second_prize": {
+     "count": 123,
+     "amount_cny": 258488
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/27/677843.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626149.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -11575,7 +11964,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、一定牛）至21:42 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/未顯示，屬未更新而非實際為零）；本期四組無獎級，不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148/2026149 官方補核同樣仍封鎖，下期覆盤再試。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 7 注 × ¥7,791,586；二等獎 242 注 × ¥100,935；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥386,158,838；獎池 ¥1,398,837,652。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/29/678057.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -13140,6 +13529,60 @@ window.SITE_DATA = {
     "note": "等候、重載、更換瀏覽環境後仍同一封鎖頁；官方一二等獎注數/金額、銷量、獎池維持未核實，第三方數字唔作官方數字，計分同累計不變。待辦條款保留，27001 覆盤再試。",
     "scoring_changed": false,
     "cumulative_changed": false
+   },
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-29",
+    "reds": [
+     5,
+     7,
+     15,
+     18,
+     27,
+     32
+    ],
+    "blue": 3,
+    "sales_cny": 386158838,
+    "pool_cny": 1398837652,
+    "first_prize": {
+     "count": 7,
+     "amount_cny": 7791586
+    },
+    "second_prize": {
+     "count": 242,
+     "amount_cny": 100935
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/29/678057.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626150.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
    }
   },
   {
@@ -13196,7 +13639,7 @@ window.SITE_DATA = {
     }
    ],
    "sources_agree": true,
-   "official_first_second_prize": "未核實：官方站被网宿云安全平台封鎖，兩個獨立來源（500.com datachart、一定牛）至21:43 HKT 均未公布一、二等獎注數/金額、銷量同獎池（欄位為0/未顯示，屬未更新而非實際為零）；本期四組無獎級，不影響計分。官方公布後再補核對；2026143/2026145/2026146/2026147/2026148/2026149/2026150 官方補核同樣仍封鎖，下期覆盤再試。",
+   "official_first_second_prize": "已補齊（官方渠道＋多來源一致）（2027-01-01 補核）：一等獎 11 注 × ¥6,372,475；二等獎 102 注 × ¥185,015；二等獎特別獎派送已於 26145 期結束，本期無；銷量 ¥394,209,668；獎池 ¥1,385,355,022。來源：期號/日期/紅藍號碼/銷量/一二三等獎注數經杭州福彩官方開獎列表核實（https://www.hzfucai.net/kjgg/ssq，該列表逐期連結中國福利彩票官方公告）；一二等獎單注金額同獎池確切數字由 500.com datachart 同樂彩網 17500.cn 兩個獨立來源一致提供，屬多來源一致嘅第三方數據，唔冒充官方直讀。中國福利彩票官網 cwl.gov.cn 官方公告（https://www.cwl.gov.cn/c/2026/12/31/678371.shtml）2027-01-01 再試仍被网宿云安全平台封鎖（HTTP 403），未能直讀；號碼、計分同累計不變。之後每期覆盤先試官網，封鎖就用杭州福彩官方列表＋多來源一致第三方數據補齊並標明來源，唔再留空白。",
    "results": {
     "A": {
      "reds": [
@@ -14750,7 +15193,61 @@ window.SITE_DATA = {
     "alternative_directions": "檢視過 distinct≥22、C 門檻1.30、B 遺漏門檻1.8、D 熱門度≤1、C 藍球近50≥5、跨期分散六個方向：回測均未顯示超出噪音改善（已計多重測試修正）。任何替代方向只影響結構紀律/分獎風險/覆蓋分散，唔提高中獎概率；證據未達門檻，唔提出換方向。"
    },
    "structural_conclusion": "四組全部通過 ssq-v2 定義並證明為全球最高分（distinct 21；B 精確邊際+4.288、C +1.970）；v2 累計紅球27對理論26.1816（z +0.193），總累計40對39.2724（z +0.14），喺噪音範圍；200期六變體配對回測（N=7，修正門檻 z≥2.690109527158866，最佳原始 z +0.000）無超出噪音改善。無需改方向。",
-   "direction_change": "none"
+   "direction_change": "none",
+   "prize_verification_2027_01_01": {
+    "verified_at": "2027-01-01T10:25:00+08:00",
+    "level": "已補齊（官方渠道＋多來源一致）",
+    "draw_date": "2026-12-31",
+    "reds": [
+     5,
+     15,
+     16,
+     17,
+     22,
+     31
+    ],
+    "blue": 8,
+    "sales_cny": 394209668,
+    "pool_cny": 1385355022,
+    "first_prize": {
+     "count": 11,
+     "amount_cny": 6372475
+    },
+    "second_prize": {
+     "count": 102,
+     "amount_cny": 185015
+    },
+    "second_prize_special": null,
+    "official_announcement_url": "https://www.cwl.gov.cn/c/2026/12/31/678371.shtml",
+    "official_announcement_direct_read": false,
+    "official_announcement_block": "cwl.gov.cn 2027-01-01 再試仍 HTTP 403（网宿云安全平台封鎖）",
+    "sources": [
+     {
+      "name": "杭州福彩官方開獎列表",
+      "url": "https://www.hzfucai.net/kjgg/ssq",
+      "covers": "期號/日期/紅藍號碼/銷量/一二三等獎注數，逐期連結 cwl.gov.cn 官方公告"
+     },
+     {
+      "name": "500.com datachart",
+      "url": "https://datachart.500.com/ssq/history/newinc/history.php?limit=4000&sort=0",
+      "covers": "獎池/一二等獎注數金額/銷量（第三方）"
+     },
+     {
+      "name": "樂彩網 17500.cn",
+      "url": "https://www.17500.cn/kj/detail-ssq-202626151.html",
+      "covers": "投注總額/獎池/各獎級注數金額（第三方）"
+     }
+    ],
+    "scoring_changed": false,
+    "cumulative_changed": false
+   },
+   "official_recheck_2027_01_01": {
+    "checked_at": "2027-01-01T10:25:00+08:00",
+    "official_status": "cwl_blocked_403_filled_via_official_channels_and_multi_source",
+    "note": "按用戶 2027-01-01 要求：官方封鎖就聯網搜尋其他可靠來源補齊，標明來源同核實程度，唔留空白。詳見 prize_verification_2027_01_01。",
+    "scoring_changed": false,
+    "cumulative_changed": false
+   }
   }
  ],
  "backtest": {
